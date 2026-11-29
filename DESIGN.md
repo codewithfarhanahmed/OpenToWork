@@ -455,3 +455,27 @@ A full-screen graphite dialog with a soft radial lift and a first-person Geist t
 - **Don't** give resting cards drop shadows or opaque grey borders. Use the hairline outline and the spotlight.
 - **Don't** let the crew build a block more than once or take longer than about 2s per section. Idle cursors stay parked off-screen.
 - **Don't** bring back the Truck-Art Workshop palette, ornament or lettering.
+
+## Added components (2026-11-30)
+
+### Floating nav pill
+- **Placement:** fixed `top:12px` and centred, width `min(1010px, 100% − 24px)`, fully rounded (`999px`; `24px` under 860px).
+- **Surface:** graphite glass `rgba(13,15,18,.72)` with a 14px backdrop blur, a hairline `--line-2` ring and a soft drop shadow.
+- **Scroll state:** after 40px of scroll it gains `.scrolled`, which deepens the background and gives the ring an acid tint.
+- **Active section:** the current section's link gets `.active`: an acid wash plus a 4px acid dot. It is driven by an IntersectionObserver with a centre band of −45% / −50%.
+- **Phones (≤860px):** a round menu button opens a solid `#0d0f12` dropdown panel with a 20px radius.
+
+### DitherVeil portrait (`js/dither-veil.js`)
+- **Source:** a vanilla port of the React Bits DitherVeil, using WebGL2 via `ogl@1.0.11` from jsDelivr with an esm.sh fallback.
+- **Setup:** mounted over `.portrait .pic` with `fit: cover` and Floyd–Steinberg dithering at `pixelSize 2`.
+- **Colours:** ink `#07080a`, paper `--acid` `#c6ff3d`, rim `--acid-3` `#2ef0a6` at 0.3.
+- **Motion:** `wander` is on, so a reveal drifts on its own (off under reduced motion). Hover develops the full-colour photo, and a click sends a burst.
+- **Fallback:** it retries once after 2s. If it still fails, it removes itself and the static greyscale portrait remains. The caption hint is `hover · click`, in acid.
+
+### DriftWall design gallery (`js/drift-wall.js`)
+- **Source:** a vanilla port of the React Bits DriftWall, with no dependencies. It shows seven design pieces on a tilted 3D wall (tilt 16°, turn −14°, depth 120).
+- **Layout:** 5 columns of 210×150 tiles, or 3 columns of 140×100 under 700px. The wall height is `clamp(380px, 62vh, 580px)`, with an edge-dissolve mask.
+- **Resting state:** greyscale tiles at opacity 0.6 under a `#07080a` overlay.
+- **Active state (hover or focus):** the tile lifts 64px in full colour, gets a 2px acid ring with an acid glow, and shows a mono caption chip. Its column stops drifting.
+- **Behaviour:** tiles link to the full-size image. The wall animates only while visible and stays still under reduced motion.
+- **Note:** a handwritten Kalam annotation in acid sits in the corner.

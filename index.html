@@ -6,6 +6,7 @@
 <title>Farhan Ahmed · Full-Stack Developer</title>
 <meta name="description" content="Farhan Ahmed, Full-Stack Developer (Next.js, PostgreSQL, Vercel) and trained graphic designer from Islamabad. Live ERP, wholesale and web projects for clients in Pakistan, the USA, the UK and Palestine."/>
 <meta name="theme-color" content="#07080a"/>
+<link rel="icon" href="favicon.svg" type="image/svg+xml"/>
 <meta property="og:title" content="Farhan Ahmed · Full-Stack Developer"/>
 <meta property="og:description" content="Full-stack developer who designs. 8 live client systems across 4 countries."/>
 <meta property="og:image" content="https://codewithfarhanahmed.github.io/OpenToWork/images/w/p-jsm.jpg"/>
@@ -52,7 +53,7 @@
   --gutter:clamp(13.5px,3vw,42px);
 }
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:60px;background:var(--bg);-webkit-text-size-adjust:100%;scrollbar-color:#2a2f38 var(--bg);color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:84px;background:var(--bg);-webkit-text-size-adjust:100%;scrollbar-color:#2a2f38 var(--bg);color-scheme:dark}
 body{background:var(--bg);color:var(--text);font-family:var(--sans);font-size:14px;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;font-feature-settings:"ss01","cv11"}
 ::selection{background:var(--acid);color:#07080a}
 ::-webkit-scrollbar{width:7.5px}
@@ -112,15 +113,23 @@ h1 .caret,h2 .caret,h3 .caret{width:.07em;min-width:3px}
 .link:hover{border-color:var(--acid);color:#fff}
 
 /* ───────── Nav ───────── */
-.nav{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(7,8,10,.72);backdrop-filter:saturate(1.6) blur(10.5px);-webkit-backdrop-filter:saturate(1.6) blur(10.5px);border-bottom:1px solid var(--line)}
-.nav-in{display:flex;align-items:center;gap:15px;height:45px;padding:0 var(--gutter);max-width:990px;margin:0 auto}
-.brand{display:flex;align-items:center;gap:7.5px;font-weight:600;font-size:13px;letter-spacing:-.01em;white-space:nowrap}
-.brand .mark{width:19.5px;height:19.5px;border-radius:6px;display:grid;place-items:center;background:var(--acid-grad);color:#0a0a0b;font:700 13px/1 var(--mono)}
+.nav{position:fixed;top:12px;left:50%;transform:translateX(-50%);width:min(1010px,calc(100% - 24px));z-index:50;border-radius:999px;background:rgba(13,15,18,.72);backdrop-filter:saturate(1.6) blur(14px);-webkit-backdrop-filter:saturate(1.6) blur(14px);box-shadow:inset 0 0 0 1px var(--line-2),0 18px 40px -22px rgba(0,0,0,.9);transition:background .3s,box-shadow .3s}
+.nav.scrolled{background:rgba(13,15,18,.9);box-shadow:inset 0 0 0 1px rgba(198,255,61,.22),0 18px 40px -22px rgba(0,0,0,.95)}
+.nav-in{display:flex;align-items:center;gap:12px;height:48px;padding:0 6px 0 8px}
+.brand{display:flex;align-items:center;gap:8px;padding:4px 8px 4px 4px;border-radius:999px;font-weight:600;font-size:13px;letter-spacing:-.01em;white-space:nowrap}
+.brand .mark{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--acid-grad);color:#0a0a0b;font:700 13px/1 var(--mono)}
 .nav-links{display:flex;gap:2px;margin-left:auto;list-style:none}
-.nav-links a{display:block;padding:5.25px 9px;border-radius:6px;font:400 13px/1.4 var(--mono);color:var(--muted);transition:color .2s,background .2s}
+.nav-links a{position:relative;display:block;padding:6px 12px;border-radius:999px;font:400 13px/1.4 var(--mono);color:var(--muted);transition:color .2s,background .2s}
 .nav-links a:hover{color:var(--text);background:rgba(255,255,255,.05)}
+.nav-links a.active{color:var(--text);background:rgba(198,255,61,.1)}
+.nav-links a.active::before{content:'';position:absolute;left:50%;bottom:3px;width:4px;height:4px;margin-left:-2px;border-radius:50%;background:var(--acid)}
+.nav .btn.sm{height:36px;padding:0 15px}
+.menu-btn{display:none;width:36px;height:36px;border:0;border-radius:50%;background:rgba(255,255,255,.06);color:var(--text);cursor:pointer;place-items:center}
+.menu-btn svg{width:16px;height:16px}
 .nav .btn{margin-left:6px}
-@media(max-width:860px){.nav-links{display:none}.nav .btn{margin-left:auto}}
+@media(max-width:860px){.nav{border-radius:24px}.nav .btn{margin-left:auto}.menu-btn{display:grid}
+.nav-links{display:none;position:absolute;left:0;right:0;top:calc(100% + 8px);flex-direction:column;gap:2px;padding:8px;border-radius:20px;background:#0d0f12;box-shadow:inset 0 0 0 1px var(--line-2),0 24px 50px -20px rgba(0,0,0,.95)}
+.nav.open .nav-links{display:flex}.nav-links a{padding:11px 14px;border-radius:12px;font-size:14px}.nav-links a.active::before{left:6px;bottom:auto;top:50%;margin:-2px 0 0}}
 
 /* ───────── Layout ───────── */
 .wrap{width:min(900px,100%);margin:0 auto;padding:0 var(--gutter)}
@@ -147,6 +156,10 @@ h2.title{font-size:clamp(25.5px,3.45vw,45px);font-weight:600;line-height:1.04;le
 .portrait .pic{position:relative;border-radius:12px;overflow:hidden;aspect-ratio:4/5;background:radial-gradient(120% 80% at 50% 0%,#1b1d22,#0b0c0f 70%)}
 .portrait .pic::after{content:'';position:absolute;inset:0;background:repeating-linear-gradient(180deg,rgba(255,255,255,.025) 0 1px,transparent 1px 2.25px);pointer-events:none;mix-blend-mode:screen}
 .portrait img{filter:grayscale(1) contrast(1.08);position:absolute;left:50%;bottom:0;width:104%;max-width:none;transform:translateX(-50%)}
+.portrait .veil{position:absolute;inset:0;z-index:1;opacity:0;transition:opacity .9s ease;cursor:crosshair}
+.portrait .veil.ready{opacity:1}
+.portrait .pic.veiled::after{display:none}
+.veil-hint{color:var(--acid);white-space:nowrap}
 .portrait figcaption{display:flex;justify-content:space-between;gap:7.5px;padding:10.5px 4.5px 3px;font:400 13px/1.4 var(--mono);color:var(--dim)}
 @media(max-width:900px){.hero-grid{grid-template-columns:1fr}.portrait{width:min(62%,187.5px);order:-1;padding:4.5px}.portrait .pic{aspect-ratio:1}.portrait figcaption{display:none}.hero{padding-top:63px}}
 
@@ -312,6 +325,32 @@ footer{max-width:900px;margin:0 auto;padding:30px var(--gutter) 82.5px;display:f
 #start .boot .p{color:var(--text)}#start .boot .o{color:var(--dim)}
 #start .boot .blk{display:inline-block;width:.55em;height:1em;margin-left:3px;vertical-align:-.15em;background:var(--acid);animation:blink .8s steps(1) infinite}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}#start{transition:opacity .3s}#start.go{transform:none}}
+
+@media(max-width:600px){.hud button span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.hud button{padding:0 11px}.hud{gap:6px}}
+.drift-wall__cap{max-width:calc(100% - 16px)}
+@media(max-width:700px){.drift-wall__cap{font-size:11px}}
+/* ───────── DriftWall (React Bits port) themed for the site ───────── */
+.wall-wrap{position:relative;margin-bottom:18px}
+.wall{height:clamp(380px,62vh,580px);border-radius:18px}
+.wall-hint{position:absolute;right:18px;bottom:10px;z-index:3;font-size:17px;transform:rotate(-3deg);pointer-events:none}
+.drift-wall{position:relative;width:100%;overflow:hidden;perspective:var(--dw-perspective,1200px);perspective-origin:50% 50%;
+  -webkit-mask-image:radial-gradient(ellipse 78% 82% at 50% 46%,#000 var(--dw-edge),transparent 100%),linear-gradient(to top,#000 var(--dw-edge),transparent 100%);
+  -webkit-mask-composite:source-in;mask-image:radial-gradient(ellipse 78% 82% at 50% 46%,#000 var(--dw-edge),transparent 100%),linear-gradient(to top,#000 var(--dw-edge),transparent 100%);mask-composite:intersect}
+.drift-wall__plane{position:absolute;top:50%;left:50%;display:flex;flex-direction:row;transform-style:preserve-3d;cursor:pointer;transform-origin:50% 50%;will-change:transform}
+.drift-wall__col{position:relative;width:calc(var(--dw-tile-w) + var(--dw-gap));transform-style:preserve-3d}
+.drift-wall__track{display:flex;flex-direction:column;will-change:transform;transform-style:preserve-3d}
+.drift-wall__tile{position:relative;display:block;width:100%;height:calc(var(--dw-tile-h) + var(--dw-gap));flex:0 0 auto;outline:none;transform-style:preserve-3d}
+.drift-wall__inner{position:absolute;inset:calc(var(--dw-gap)/2);display:block;border-radius:var(--dw-radius);overflow:hidden;background:#0d0f12;opacity:var(--dw-dim);transform:translateZ(0);pointer-events:none;box-shadow:0 0 0 1px var(--line);
+  transition:transform .42s cubic-bezier(.22,1,.36,1),opacity .42s cubic-bezier(.22,1,.36,1),box-shadow .42s cubic-bezier(.22,1,.36,1)}
+.drift-wall__tile img{width:100%;height:100%;object-fit:cover;display:block;filter:grayscale(var(--dw-gray)) saturate(.92);transition:filter .42s cubic-bezier(.22,1,.36,1);user-select:none;-webkit-user-drag:none}
+.drift-wall__overlay{position:absolute;inset:0;background:var(--dw-overlay);opacity:.42;pointer-events:none;transition:opacity .42s cubic-bezier(.22,1,.36,1)}
+.drift-wall__cap{position:absolute;left:8px;bottom:8px;padding:3px 8px;border-radius:6px;background:rgba(7,8,10,.82);color:var(--text);font:500 12px/1.4 var(--mono);opacity:0;transform:translateY(4px);transition:opacity .3s,transform .3s}
+.drift-wall__tile.is-active .drift-wall__inner,.drift-wall__tile:focus-visible .drift-wall__inner{opacity:1;transform:translateZ(var(--dw-lift));box-shadow:0 24px 60px -18px rgba(0,0,0,.8),0 0 0 2px var(--acid),0 0 40px -6px rgba(198,255,61,.45)}
+.drift-wall__tile.is-active img,.drift-wall__tile:focus-visible img{filter:grayscale(0) saturate(1.05)}
+.drift-wall__tile.is-active .drift-wall__overlay,.drift-wall__tile:focus-visible .drift-wall__overlay{opacity:0}
+.drift-wall__tile.is-active .drift-wall__cap,.drift-wall__tile:focus-visible .drift-wall__cap{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.drift-wall__plane,.drift-wall__track{will-change:auto}}
+@media(max-width:700px){.wall{height:420px}.wall-hint{right:10px;font-size:15px}}
 </style>
 </head>
 <body>
@@ -325,6 +364,7 @@ footer{max-width:900px;margin:0 auto;padding:30px var(--gutter) 82.5px;display:f
   <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></symbol>
   <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
   <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
   <symbol id="i-skip" viewBox="0 0 24 24"><path d="M5 5l10 7-10 7zM19 5v14"/></symbol>
   <symbol id="cursor" viewBox="0 0 24 24"><path d="M4 2.5 19.5 11l-7 1.6-3.4 6.9z" fill="#c6ff3d" stroke="#07080a" stroke-width="1.4" stroke-linejoin="round"/></symbol>
 </svg>
@@ -352,7 +392,7 @@ footer{max-width:900px;margin:0 auto;padding:30px var(--gutter) 82.5px;display:f
 <header class="nav">
   <div class="nav-in">
     <a class="brand" href="#top" aria-label="Farhan Ahmed, back to top"><span class="mark" aria-hidden="true">FA</span>Farhan Ahmed</a>
-    <ul class="nav-links">
+    <ul class="nav-links" id="nav-links">
       <li><a href="#about">About</a></li>
       <li><a href="#projects">Projects</a></li>
       <li><a href="#experience">Experience</a></li>
@@ -361,6 +401,7 @@ footer{max-width:900px;margin:0 auto;padding:30px var(--gutter) 82.5px;display:f
       <li><a href="#contact">Contact</a></li>
     </ul>
     <a class="btn primary sm paintable" href="resume/Farhan-Ahmed-CV.pdf" download><svg class="icon"><use href="#i-down"/></svg>Resume</a>
+    <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><svg class="icon"><use href="#i-menu"/></svg></button>
   </div>
 </header>
 
@@ -381,8 +422,8 @@ footer{max-width:900px;margin:0 auto;padding:30px var(--gutter) 82.5px;display:f
         <p class="facts" data-show><span class="avail"><span class="dot"></span><b>Open to full-stack roles</b></span><span class="f">Islamabad</span><span class="f"><b>3+ yrs</b></span><span class="f"><b>8 live sites</b></span><span class="f"><b>4 countries</b></span></p>
       </div>
       <figure class="portrait card paintable spot" data-outline data-paint style="position:relative"><span class="note" style="left:-150px;bottom:70px" data-show><span>yes, the sunglasses were a design decision</span><svg viewBox="0 0 46 34"><path d="M2 8c14-6 28 0 38 18"/><path d="M33 22l7 5 1-9"/></svg></span>
-        <div class="pic"><img src="images/w/portrait.png" alt="Portrait of Farhan Ahmed" width="520" height="548" data-develop fetchpriority="high"></div>
-        <figcaption data-show><span>Farhan Ahmed</span><span>Islamabad, PK</span></figcaption>
+        <div class="pic"><img src="images/w/portrait.png" alt="Portrait of Farhan Ahmed" width="520" height="548" data-develop fetchpriority="high"><div class="veil" aria-hidden="true"></div></div>
+        <figcaption data-show><span>Farhan Ahmed</span><span class="veil-hint">hover · click</span></figcaption>
       </figure>
     </div>
     <nav class="domains" aria-label="Live client sites" data-build data-name="the live domains">
@@ -531,6 +572,10 @@ footer{max-width:900px;margin:0 auto;padding:30px var(--gutter) 82.5px;display:f
       <h2 class="title" id="design-h" data-type>Before the code, there were posters</h2>
       <p class="lede" data-type>Print and event work for Riphah International University. The backdrop below went from my Inkscape file to the printed wall at the job fair.</p>
     </div>
+    <div class="wall-wrap" data-build data-name="the design wall">
+      <div class="wall" id="design-wall" data-show aria-label="Drifting wall of design work: hover a tile to bring it forward"></div>
+      <p class="wall-hint" data-show><span class="hand">hover a poster · click to open it full size</span></p>
+    </div>
     <div class="works">
       <figure class="pair card paintable spot" data-build data-name="artboard to backdrop" data-outline data-paint>
         <img src="images/w/process-inkscape-backdrop.jpg" alt="Open House and Job Fair backdrop being designed in Inkscape" width="1100" height="547" loading="lazy" data-develop>
@@ -538,23 +583,7 @@ footer{max-width:900px;margin:0 auto;padding:30px var(--gutter) 82.5px;display:f
         <img src="images/w/jobfair-backdrop.jpg" alt="The printed Open House and Job Fair sponsor backdrop at Riphah" width="1080" height="1080" loading="lazy" data-develop style="object-position:center 40%">
         <figcaption data-show><b>Open House &amp; Job Fair backdrop.</b> Designed in Inkscape, printed and installed for the event.</figcaption>
       </figure>
-      <figure class="work w-8 card paintable spot" data-build data-name="the Savify brochure" data-outline data-paint>
-        <img src="images/w/savify-brochure.jpg" alt="Savify multi-vendor e-commerce platform brochure" width="1100" height="778" loading="lazy" data-develop>
-        <figcaption><b data-type>Savify brochure</b><span data-type>Final-year project: AI-powered multi-vendor e-commerce platform.</span></figcaption>
-      </figure>
-      <figure class="work tall card paintable spot" data-build data-name="the Savify standee" data-outline data-paint>
-        <img src="images/w/savify-standee.jpg" alt="Farhan Ahmed beside the Savify standee he designed" width="825" height="1100" loading="lazy" data-develop>
-        <figcaption><b data-type>Savify standee</b><span data-type>At the project exhibition.</span></figcaption>
-      </figure>
-      <figure class="work w-6 card paintable spot" data-build data-name="the Job Fair post" data-outline data-paint>
-        <img src="images/w/jobfair-glimpse.jpg" alt="Glimpse from Job Fair social media post for Riphah" width="1100" height="1100" loading="lazy" data-develop>
-        <figcaption><b data-type>Glimpse from Job Fair</b><span data-type>Social post for Riphah's job fair.</span></figcaption>
-      </figure>
-      <figure class="work w-6 shot card paintable spot" data-build data-name="the banner artboard" data-outline data-paint>
-        <img src="images/w/process-inkscape-banner.jpg" alt="Job Fair 2025 banner open in Inkscape" width="1100" height="547" loading="lazy" data-develop>
-        <figcaption><b data-type>Job Fair 2025 banner</b><span data-type>Work in progress in Inkscape.</span></figcaption>
-      </figure>
-    </div>
+      </div>
   </div>
 </section>
 
@@ -890,6 +919,55 @@ function initGlobe(){
 }
 (function(){var sc=document.createElement('script');sc.src='https://cdn.jsdelivr.net/npm/three@0.152.2/build/three.min.js';sc.async=true;sc.onload=initGlobe;document.head.appendChild(sc);})();
 })();
+</script>
+<script>
+(function(){
+  var nav=document.querySelector('.nav'),btn=nav.querySelector('.menu-btn'),links=[].slice.call(nav.querySelectorAll('.nav-links a'));
+  addEventListener('scroll',function(){nav.classList.toggle('scrolled',scrollY>40);},{passive:true});
+  btn.addEventListener('click',function(){var o=nav.classList.toggle('open');btn.setAttribute('aria-expanded',o?'true':'false');btn.setAttribute('aria-label',o?'Close menu':'Open menu');});
+  links.forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open');btn.setAttribute('aria-expanded','false');});});
+  var map={};links.forEach(function(a){map[a.getAttribute('href').slice(1)]=a;});
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.remove('active')});var a=map[e.target.id];if(a)a.classList.add('active');}});},{rootMargin:'-45% 0px -50% 0px'});
+  Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});
+})();
+</script>
+<script type="module">
+import { mountDitherVeil } from './js/dither-veil.js';
+const pic = document.querySelector('.portrait .pic'), veil = pic && pic.querySelector('.veil');
+if (veil) {
+  const opts = {
+    src: 'images/w/portrait.png', fit: 'cover', pattern: 'floyd', pixelSize: 2,
+    inkColor: '#07080a', paperColor: '#c6ff3d', contrast: 1.35, brightness: 0.2,
+    revealRadius: 110, softness: 0.6, linger: 1.2, rimColor: '#2ef0a6', rim: 0.3,
+    wander: true, clickBurst: true
+  };
+  const ok = () => { veil.classList.add('ready'); pic.classList.add('veiled'); };
+  mountDitherVeil(veil, opts).then(ok).catch(() => new Promise(r => setTimeout(r, 2000))
+    .then(() => { veil.textContent = ''; return mountDitherVeil(veil, opts); }).then(ok)
+    .catch(err => { console.warn('DitherVeil unavailable:', err && err.message); veil.remove(); }));
+}
+</script>
+<script type="module">
+import { mountDriftWall } from './js/drift-wall.js';
+const wall = document.getElementById('design-wall');
+if (wall) {
+  const img = n => 'images/w/' + n + '.jpg';
+  const items = [
+    { image: img('savify-brochure'), title: 'Savify brochure', href: img('savify-brochure') },
+    { image: img('jobfair-glimpse'), title: 'Glimpse from Job Fair', href: img('jobfair-glimpse') },
+    { image: img('savify-standee'), title: 'Savify standee', href: img('savify-standee') },
+    { image: img('jobfair-backdrop'), title: 'Job Fair backdrop', href: img('jobfair-backdrop') },
+    { image: img('process-inkscape-banner'), title: 'Job Fair banner in Inkscape', href: img('process-inkscape-banner') },
+    { image: img('savify-team'), title: 'Savify team sheet', href: img('savify-team') },
+    { image: img('process-inkscape-backdrop'), title: 'Backdrop artboard in Inkscape', href: img('process-inkscape-backdrop') }
+  ];
+  const small = innerWidth < 700;
+  mountDriftWall(wall, items, {
+    columns: small ? 3 : 5, tileWidth: small ? 140 : 210, tileHeight: small ? 100 : 150, gap: small ? 12 : 16, radius: 12,
+    tilt: 16, turn: -14, perspective: 1200, depth: 120, speed: 34, direction: 'up', variance: 0.45, parallax: 0.6,
+    lift: 64, fade: 0.6, dim: 0.6, grayscale: true, overlayColor: '#07080a'
+  });
+}
 </script>
 </body>
 </html>
