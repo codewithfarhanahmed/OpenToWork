@@ -33,19 +33,19 @@
   --muted:#a0a3ab;
   --dim:#8a8e98;
   --glow:#ffffff;
-  --acid:#c6ff3d;
-  --acid-2:#8dff5c;
-  --acid-3:#2ef0a6;
-  --acid-grad:linear-gradient(115deg,#e6ff57 0%,#c6ff3d 38%,#8dff5c 68%,#2ef0a6 100%);
-  --acid-soft:rgba(198,255,61,.16);
+  --acid:#5ee7ff;
+  --acid-2:#38d4f5;
+  --acid-3:#22a6e0;
+  --acid-grad:linear-gradient(115deg,#d6f9ff 0%,#5ee7ff 38%,#38d4f5 68%,#22a6e0 100%);
+  --acid-soft:rgba(94,231,255,.16);
   --hand:'Kalam',cursive;
   --glow-soft:rgba(255,255,255,.14);
-  --live:#c6ff3d;
-  --c-frame:#c6ff3d;
-  --c-copy:#c6ff3d;
-  --c-fill:#c6ff3d;
-  --c-media:#c6ff3d;
-  --c-ship:#c6ff3d;
+  --live:#5ee7ff;
+  --c-frame:#5ee7ff;
+  --c-copy:#5ee7ff;
+  --c-fill:#5ee7ff;
+  --c-media:#5ee7ff;
+  --c-ship:#5ee7ff;
   --sans:'Geist',ui-sans-serif,system-ui,sans-serif;
   --mono:'Geist Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
   --ease:cubic-bezier(.16,1,.3,1);
@@ -69,7 +69,7 @@ a{color:inherit;text-decoration:none}
 @media(max-width:900px){.note{position:static;transform:rotate(-2deg);margin:10px 0 0;max-width:none}.note svg{display:none}}
 
 #bg-canvas{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;opacity:.5}
-.glow-top{position:absolute;left:-18vw;top:-22vh;width:78vw;height:95vh;z-index:0;pointer-events:none;background:radial-gradient(closest-side,rgba(198,255,61,.20),rgba(46,240,166,.07) 55%,transparent 75%);filter:blur(10px)}
+.glow-top{position:absolute;left:-18vw;top:-22vh;width:78vw;height:95vh;z-index:0;pointer-events:none;background:radial-gradient(closest-side,rgba(94,231,255,.20),rgba(34,166,224,.07) 55%,transparent 75%);filter:blur(10px)}
 main,.nav,footer{position:relative;z-index:2}
 
 /* ───────── Surfaces: fill lives on ::before so the Fill cursor can spread it ───────── */
@@ -82,7 +82,7 @@ main,.nav,footer{position:relative;z-index:2}
 .building .ol rect{stroke:rgba(255,255,255,.75)}
 /* spotlight border that follows the pointer */
 .spot::after{content:'';position:absolute;inset:0;border-radius:inherit;padding:1px;pointer-events:none;z-index:2;opacity:0;transition:opacity .35s ease;
-  background:radial-gradient(270px circle at var(--mx,50%) var(--my,50%),rgba(198,255,61,.6),rgba(255,255,255,.08) 40%,transparent 70%);
+  background:radial-gradient(270px circle at var(--mx,50%) var(--my,50%),rgba(94,231,255,.6),rgba(255,255,255,.08) 40%,transparent 70%);
   -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
 .spot:hover::after{opacity:1}
 
@@ -103,8 +103,8 @@ h1 .caret,h2 .caret,h3 .caret{width:.07em;min-width:3px}
 
 /* ───────── Buttons: white pill is the primary action ───────── */
 .btn{display:inline-flex;align-items:center;gap:.55em;height:34.5px;padding:0 15px;border-radius:749.25px;font:600 13px/1 var(--sans);letter-spacing:-.005em;white-space:nowrap;cursor:pointer;border:0;background:none;transition:transform .25s var(--ease),background .25s,box-shadow .25s,color .25s}
-.btn.primary{--fill:var(--acid-grad);color:#07080a;box-shadow:0 10px 30px -12px rgba(198,255,61,.55)}
-.btn.primary:hover{transform:translateY(-1px);box-shadow:0 14px 38px -12px rgba(198,255,61,.75)}
+.btn.primary{--fill:var(--acid-grad);color:#07080a;box-shadow:0 10px 30px -12px rgba(94,231,255,.55)}
+.btn.primary:hover{transform:translateY(-1px);box-shadow:0 14px 38px -12px rgba(94,231,255,.75)}
 .btn.ghost{--fill:rgba(255,255,255,.04);color:var(--text);box-shadow:inset 0 0 0 1px var(--line-2)}
 .btn.ghost:hover{box-shadow:inset 0 0 0 1px rgba(255,255,255,.3);background:rgba(255,255,255,.04)}
 .btn .ol rect{stroke:transparent}
@@ -114,14 +114,14 @@ h1 .caret,h2 .caret,h3 .caret{width:.07em;min-width:3px}
 
 /* ───────── Nav ───────── */
 .nav{position:fixed;top:12px;left:50%;transform:translateX(-50%);width:min(1010px,calc(100% - 24px));z-index:50;border-radius:999px;background:rgba(13,15,18,.72);backdrop-filter:saturate(1.6) blur(14px);-webkit-backdrop-filter:saturate(1.6) blur(14px);box-shadow:inset 0 0 0 1px var(--line-2),0 18px 40px -22px rgba(0,0,0,.9);transition:background .3s,box-shadow .3s}
-.nav.scrolled{background:rgba(13,15,18,.9);box-shadow:inset 0 0 0 1px rgba(198,255,61,.22),0 18px 40px -22px rgba(0,0,0,.95)}
+.nav.scrolled{background:rgba(13,15,18,.9);box-shadow:inset 0 0 0 1px rgba(94,231,255,.22),0 18px 40px -22px rgba(0,0,0,.95)}
 .nav-in{display:flex;align-items:center;gap:12px;height:48px;padding:0 6px 0 8px}
 .brand{display:flex;align-items:center;gap:8px;padding:4px 8px 4px 4px;border-radius:999px;font-weight:600;font-size:13px;letter-spacing:-.01em;white-space:nowrap}
 .brand .mark{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--acid-grad);color:#0a0a0b;font:700 13px/1 var(--mono)}
 .nav-links{display:flex;gap:2px;margin-left:auto;list-style:none}
 .nav-links a{position:relative;display:block;padding:6px 12px;border-radius:999px;font:400 13px/1.4 var(--mono);color:var(--muted);transition:color .2s,background .2s}
 .nav-links a:hover{color:var(--text);background:rgba(255,255,255,.05)}
-.nav-links a.active{color:var(--text);background:rgba(198,255,61,.1)}
+.nav-links a.active{color:var(--text);background:rgba(94,231,255,.1)}
 .nav-links a.active::before{content:'';position:absolute;left:50%;bottom:3px;width:4px;height:4px;margin-left:-2px;border-radius:50%;background:var(--acid)}
 .nav .btn.sm{height:36px;padding:0 15px}
 .menu-btn{display:none;width:36px;height:36px;border:0;border-radius:50%;background:rgba(255,255,255,.06);color:var(--text);cursor:pointer;place-items:center}
@@ -193,7 +193,7 @@ h2.title{font-size:clamp(25.5px,3.45vw,45px);font-weight:600;line-height:1.04;le
 .flagship.flip{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr)}
 .flagship.wide{grid-template-columns:1fr;padding:clamp(9px,1.05vw,13.5px) clamp(9px,1.05vw,13.5px) clamp(19.5px,2.25vw,30px)}
 .flagship.wide .browser img{aspect-ratio:16/7.95;max-height:min(36vh,400px);width:100%;object-fit:cover;object-position:top}
-.flagship.wide .browser{box-shadow:0 0 0 1px var(--line-2),0 50px 120px -50px rgba(198,255,61,.45)}
+.flagship.wide .browser{box-shadow:0 0 0 1px var(--line-2),0 50px 120px -50px rgba(94,231,255,.45)}
 .flagship.wide .case{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 clamp(21px,3vw,48px);padding:clamp(7.5px,1.2vw,16.5px) clamp(7.5px,1.2vw,16.5px) 0}
 .flagship.wide h3{font-size:clamp(25.5px,3vw,39px)}
 .flagship.wide .case-l{grid-column:1}.flagship.wide .case-r{grid-column:2;padding-top:6px}
@@ -212,14 +212,14 @@ summary::-webkit-details-marker{display:none}
 summary svg{width:10.5px;height:10.5px;transition:transform .3s var(--ease)}
 details[open] summary svg{transform:rotate(45deg)}
 details p{margin-top:7.5px;font-size:13px;color:var(--muted)}
-.index{list-style:none;margin-top:clamp(24px,3vw,40px);border-top:1px solid var(--line)}
+.index{list-style:none;margin-top:0;border-top:1px solid var(--line)}
 .index li{position:relative}
-.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr) minmax(0,.9fr) auto;gap:18px;align-items:baseline;padding:20px 4px;border-bottom:1px solid var(--line);transition:background .25s,padding .35s var(--ease)}
-.row:hover{background:linear-gradient(90deg,rgba(198,255,61,.07),transparent 70%);padding-left:14px}
+.row{display:grid;grid-template-columns:minmax(150px,1.05fr) minmax(0,2fr) minmax(140px,.95fr) minmax(170px,auto);gap:18px;align-items:baseline;padding:20px 4px;border-bottom:1px solid var(--line);transition:background .25s,padding .35s var(--ease)}
+.row:hover{background:linear-gradient(90deg,rgba(94,231,255,.07),transparent 70%);padding-left:14px}
 .row .nm{font-size:clamp(18px,1.7vw,22px);font-weight:600;letter-spacing:-.02em}
 .row .ds{color:var(--muted);font-size:14px}
 .row .wh{color:var(--dim);font-size:13px}
-.row .dm{display:inline-flex;align-items:center;gap:6px;color:var(--text);font-size:13px;white-space:nowrap}
+.row .dm{justify-self:end;display:inline-flex;align-items:center;gap:6px;color:var(--text);font-size:13px;white-space:nowrap}
 .row:hover .dm{color:var(--acid)}
 .row .peek{position:absolute;right:120px;top:50%;width:240px;border-radius:8px;box-shadow:0 0 0 1px var(--line-2),0 24px 50px -20px rgba(0,0,0,.9);opacity:0;transform:translateY(-50%) rotate(-3deg) scale(.94);transition:opacity .3s,transform .4s var(--ease);pointer-events:none;z-index:5}
 .row:hover .peek{opacity:1;transform:translateY(-50%) rotate(-2deg) scale(1)}
@@ -261,6 +261,7 @@ details p{margin-top:7.5px;font-size:13px;color:var(--muted)}
 @media(max-width:600px){.work,.w-8,.w-6{grid-column:span 12}}
 
 /* ───────── Awards & certificates ───────── */
+.certlist{margin-top:8px}.certlist dt{color:var(--acid)}
 .awards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px;margin-bottom:12px}
 .award{padding:6px 6px 9px;margin:0}
 .award img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:7.5px}
@@ -345,12 +346,46 @@ footer{max-width:900px;margin:0 auto;padding:30px var(--gutter) 82.5px;display:f
 .drift-wall__tile img{width:100%;height:100%;object-fit:cover;display:block;filter:grayscale(var(--dw-gray)) saturate(.92);transition:filter .42s cubic-bezier(.22,1,.36,1);user-select:none;-webkit-user-drag:none}
 .drift-wall__overlay{position:absolute;inset:0;background:var(--dw-overlay);opacity:.42;pointer-events:none;transition:opacity .42s cubic-bezier(.22,1,.36,1)}
 .drift-wall__cap{position:absolute;left:8px;bottom:8px;padding:3px 8px;border-radius:6px;background:rgba(7,8,10,.82);color:var(--text);font:500 12px/1.4 var(--mono);opacity:0;transform:translateY(4px);transition:opacity .3s,transform .3s}
-.drift-wall__tile.is-active .drift-wall__inner,.drift-wall__tile:focus-visible .drift-wall__inner{opacity:1;transform:translateZ(var(--dw-lift));box-shadow:0 24px 60px -18px rgba(0,0,0,.8),0 0 0 2px var(--acid),0 0 40px -6px rgba(198,255,61,.45)}
+.drift-wall__tile.is-active .drift-wall__inner,.drift-wall__tile:focus-visible .drift-wall__inner{opacity:1;transform:translateZ(var(--dw-lift));box-shadow:0 24px 60px -18px rgba(0,0,0,.8),0 0 0 2px var(--acid),0 0 40px -6px rgba(94,231,255,.45)}
 .drift-wall__tile.is-active img,.drift-wall__tile:focus-visible img{filter:grayscale(0) saturate(1.05)}
 .drift-wall__tile.is-active .drift-wall__overlay,.drift-wall__tile:focus-visible .drift-wall__overlay{opacity:0}
 .drift-wall__tile.is-active .drift-wall__cap,.drift-wall__tile:focus-visible .drift-wall__cap{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.drift-wall__plane,.drift-wall__track{will-change:auto}}
 @media(max-width:700px){.wall{height:420px}.wall-hint{right:10px;font-size:15px}}
+
+/* ───────── 3D scroll scenes ───────── */
+.scene{position:relative;height:260vh;z-index:2}
+.scene-pin{position:sticky;top:0;height:100vh;display:flex;align-items:center;overflow:hidden}
+.scene-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,64px);align-items:center;width:min(1200px,100%)}
+.scene-grid.flip .stage{order:-1}
+.scene-copy .title{margin-bottom:18px}
+.layer-key,.snip-key{list-style:none;display:grid;gap:6px;margin-top:10px}
+.layer-key li,.snip-key li{display:grid;grid-template-columns:86px 1fr;gap:12px;padding:12px 14px;border-radius:12px;color:var(--dim);transition:background .4s,color .4s,box-shadow .4s}
+.layer-key b,.snip-key b{color:var(--dim);font-weight:500;font-size:13px;transition:color .4s}
+.layer-key li span,.snip-key li span{font-size:14px}
+.layer-key li.on,.snip-key li.on{background:rgba(94,231,255,.06);color:var(--text);box-shadow:inset 0 0 0 1px rgba(94,231,255,.25)}
+.layer-key li.on b,.snip-key li.on b{color:var(--acid)}
+.stage{position:relative;height:min(70vh,560px);perspective:1400px;display:grid;place-items:center}
+.stack3d{position:relative;width:min(420px,80%);aspect-ratio:1.45;transform-style:preserve-3d;transform:rotateX(58deg) rotateZ(-38deg)}
+.plate{position:absolute;inset:0;border-radius:18px;padding:16px 18px;display:flex;flex-direction:column;justify-content:space-between;
+  background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.015));box-shadow:inset 0 0 0 1px rgba(255,255,255,.14),0 30px 60px -30px rgba(0,0,0,.9);
+  backdrop-filter:blur(2px);transition:box-shadow .4s,background .4s}
+.plate i{font-style:normal;font-size:13px;color:var(--muted)}
+.plate code{font:400 12.5px/1.5 var(--mono);color:var(--dim)}
+.plate.on{background:linear-gradient(160deg,rgba(94,231,255,.18),rgba(94,231,255,.03));box-shadow:inset 0 0 0 1px rgba(94,231,255,.55),0 0 60px -10px rgba(94,231,255,.35)}
+.plate.on i,.plate.on code{color:var(--text)}
+.prism{position:relative;width:min(440px,84%);height:300px;transform-style:preserve-3d}
+.codewin{position:absolute;inset:0;margin:0;border-radius:14px;overflow:hidden;background:#0b0e10;box-shadow:inset 0 0 0 1px var(--line-2),0 30px 70px -30px rgba(0,0,0,.95);backface-visibility:hidden}
+.codewin figcaption{display:flex;align-items:center;gap:8px;height:32px;padding:0 12px;border-bottom:1px solid var(--line);font-size:12.5px;color:var(--muted);background:#0f1316}
+.codewin figcaption::before{content:'';width:28px;height:8px;background:radial-gradient(circle at 4px 4px,#2b3036 3.5px,transparent 4px),radial-gradient(circle at 14px 4px,#2b3036 3.5px,transparent 4px),radial-gradient(circle at 24px 4px,#2b3036 3.5px,transparent 4px)}
+.codewin pre{margin:0;padding:16px 18px;font:400 13px/1.65 var(--mono);color:#c9d3d8;white-space:pre;overflow:hidden}
+.codewin .k{color:var(--acid)}.codewin .f{color:#e8f6fa}.codewin .s{color:#8fa3ab}.codewin .n{color:var(--acid-2)}
+.codewin.on{box-shadow:inset 0 0 0 1px rgba(94,231,255,.5),0 30px 80px -30px rgba(94,231,255,.35)}
+@media(max-width:900px){.scene{height:230vh}.scene-grid,.scene-grid.flip{grid-template-columns:1fr;gap:10px}.scene-grid.flip .stage{order:0}
+  .stage{height:42vh}.layer-key li,.snip-key li{grid-template-columns:70px 1fr;padding:8px 10px}.layer-key li span,.snip-key li span{font-size:13px}
+  .prism{height:250px}.codewin pre{font-size:12px;padding:12px}
+  .layer-key li:not(.on) span,.snip-key li:not(.on) span{display:none}.layer-key,.snip-key{grid-template-columns:repeat(2,minmax(0,1fr))}.layer-key li.on,.snip-key li.on{grid-column:1/-1}.scene-copy .lede{display:none}.scene-copy .title{margin-bottom:8px}}
+@media(prefers-reduced-motion:reduce){.scene{height:auto}.scene-pin{position:relative;height:auto;padding:80px 0}}
 </style>
 </head>
 <body>
@@ -366,7 +401,7 @@ footer{max-width:900px;margin:0 auto;padding:30px var(--gutter) 82.5px;display:f
   <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></symbol>
   <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
   <symbol id="i-skip" viewBox="0 0 24 24"><path d="M5 5l10 7-10 7zM19 5v14"/></symbol>
-  <symbol id="cursor" viewBox="0 0 24 24"><path d="M4 2.5 19.5 11l-7 1.6-3.4 6.9z" fill="#c6ff3d" stroke="#07080a" stroke-width="1.4" stroke-linejoin="round"/></symbol>
+  <symbol id="cursor" viewBox="0 0 24 24"><path d="M4 2.5 19.5 11l-7 1.6-3.4 6.9z" fill="#5ee7ff" stroke="#07080a" stroke-width="1.4" stroke-linejoin="round"/></symbol>
 </svg>
 
 <audio id="bg-music" loop preload="none">
@@ -426,16 +461,6 @@ footer{max-width:900px;margin:0 auto;padding:30px var(--gutter) 82.5px;display:f
         <figcaption data-show><span>Farhan Ahmed</span><span class="veil-hint">hover · click</span></figcaption>
       </figure>
     </div>
-    <nav class="domains" aria-label="Live client sites" data-build data-name="the live domains">
-      <a href="https://jsmshieldx.com" target="_blank" rel="noopener" data-show><span class="dot"></span>jsmshieldx.com</a>
-      <a href="https://caseggstraders.com" target="_blank" rel="noopener" data-show><span class="dot"></span>caseggstraders.com</a>
-      <a href="https://fastpackages.com.pk" target="_blank" rel="noopener" data-show><span class="dot"></span>fastpackages.com.pk</a>
-      <a href="https://eatshyans.com" target="_blank" rel="noopener" data-show><span class="dot"></span>eatshyans.com</a>
-      <a href="https://athrple.com" target="_blank" rel="noopener" data-show><span class="dot"></span>athrple.com</a>
-      <a href="https://accubuildestimate.com" target="_blank" rel="noopener" data-show><span class="dot"></span>accubuildestimate.com</a>
-      <a href="https://loopmtech.com" target="_blank" rel="noopener" data-show><span class="dot"></span>loopmtech.com</a>
-      <a href="https://salwadev.com" target="_blank" rel="noopener" data-show><span class="dot"></span>salwadev.com</a>
-    </nav>
   </div>
 </section>
 
@@ -456,57 +481,46 @@ footer{max-width:900px;margin:0 auto;padding:30px var(--gutter) 82.5px;display:f
   </div>
 </section>
 
+<!-- HOW I BUILD: 3D exploded stack -->
+<section class="scene" id="stack" aria-labelledby="stack-h">
+  <div class="scene-pin">
+    <div class="wrap scene-grid">
+      <div class="scene-copy">
+        <h2 class="title" id="stack-h">How a system I build fits together</h2>
+        <ol class="layer-key">
+          <li data-layer="3"><b class="mono">ui/</b><span>Next.js and React in TypeScript. Server-rendered pages, forms that validate on both sides, English and Urdu.</span></li>
+          <li data-layer="2"><b class="mono">api/</b><span>Server actions and route handlers. Every request checks who you are and what your role allows.</span></li>
+          <li data-layer="1"><b class="mono">db/</b><span>PostgreSQL holds the rules: SQL functions for stock and pricing, row-level security per user.</span></li>
+          <li data-layer="0"><b class="mono">ship/</b><span>Vercel and Neon, on the client's own domain, with backups and a handover guide.</span></li>
+        </ol>
+      </div>
+      <div class="stage" aria-hidden="true">
+        <div class="stack3d">
+          <div class="plate" data-layer="0"><i class="mono">ship/</i><code>vercel deploy --prod · neon branch main · backup nightly</code></div>
+          <div class="plate" data-layer="1"><i class="mono">db/</i><code>create policy own_rows on orders using (owner_id = auth.uid());</code></div>
+          <div class="plate" data-layer="2"><i class="mono">api/</i><code>export async function placeOrder(form) { await requireRole('sales') … }</code></div>
+          <div class="plate" data-layer="3"><i class="mono">ui/</i><code>&lt;OrderForm dealer={dealer} onSubmit={placeOrder} /&gt;</code></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- PROJECTS -->
 <section class="sec" id="projects" aria-labelledby="proj-h">
   <div class="wrap">
     <div class="sec-head" data-build data-name="the projects heading">
       <h2 class="title" id="proj-h" data-type>Things I've shipped</h2>
-      <p class="lede" data-type>Eight sites for real businesses, all still running. The two biggest systems first. Every link goes to the real thing, not a mockup.</p>
+      <p class="lede" data-type>Eight sites for real businesses, all still running. Hover a row for a preview; every link goes to the real thing, not a mockup.</p>
     </div>
 
-    <article class="flagship wide card paintable spot" data-build data-name="JSM SHIELD X" data-outline data-paint><span class="note" style="right:-28px;top:-38px" data-show><svg viewBox="0 0 46 34" style="transform:scaleX(-1)"><path d="M2 8c14-6 28 0 38 18"/><path d="M33 22l7 5 1-9"/></svg><span>15-point brief. every point shipped.</span></span>
-      <div class="browser"><div class="bar"><span class="lights"><i></i><i></i><i></i></span><span class="url"><svg class="icon"><use href="#i-lock"/></svg>jsmshieldx.com</span></div>
-        <img src="images/w/p-jsm.jpg" alt="JSM SHIELD X homepage: protection for every phone at wholesale rates" width="1100" height="688" loading="lazy" data-develop></div>
-      <div class="case">
-        <div class="case-l"><h3 data-type>JSM SHIELD X</h3>
-        <p data-type>A full wholesale and dealer platform for a mobile-protection distributor.</p>
-        <dl class="facts-grid" data-show>
-          <dt>Client</dt><dd>Mobile-protection distributor · Pakistan</dd>
-          <dt>Built</dt><dd>Wholesale &amp; dealer platform</dd>
-          <dt>Stack</dt><dd>Next.js · TypeScript · PostgreSQL · Neon · Vercel · Claude Code</dd>
-        </dl></div>
-        <div class="case-r"><ul class="feats" data-show>
-          <li><svg class="icon"><use href="#i-check"/></svg>Dealer accounts with three price levels: list, deal and dealer</li>
-          <li><svg class="icon"><use href="#i-check"/></svg>Find-by-phone-model search and Excel bulk ordering</li>
-          <li><svg class="icon"><use href="#i-check"/></svg>Stock history, staff roles and an easy Urdu mode for buyers</li>
-        </ul>
-        <details data-show><summary><svg class="icon"><use href="#i-plus"/></svg>Case notes</summary><p>Built from a 15-point client brief: brands and categories, machine support pages, order tracking, SEO, owner/manager/sales/stock roles, backup and restore scripts, plus a handover pack (admin guide, deployment, maintenance and testing report).</p></details>
-        <a class="btn ghost paintable" href="https://jsmshieldx.com" target="_blank" rel="noopener" data-outline data-paint><span data-type>Visit jsmshieldx.com</span><svg class="icon"><use href="#i-out"/></svg></a></div>
-      </div>
-    </article>
-
-    <article class="flagship flip card paintable spot" data-build data-name="Chaudhary &amp; Sons ERP" data-outline data-paint>
-      <div class="browser"><div class="bar"><span class="lights"><i></i><i></i><i></i></span><span class="url"><svg class="icon"><use href="#i-lock"/></svg>caseggstraders.com</span></div>
-        <img src="images/w/p-eggs.jpg" alt="Chaudhary &amp; Sons Eggs Traders ERP sign-in screen" width="1100" height="688" loading="lazy" data-develop></div>
-      <div>
-        <h3 data-type>Chaudhary &amp; Sons Eggs Traders</h3>
-        <p data-type>An ERP for an Islamabad egg wholesaler, with the business rules inside the database.</p>
-        <dl class="facts-grid" data-show>
-          <dt>Client</dt><dd>Egg wholesaler · Islamabad</dd>
-          <dt>Built</dt><dd>ERP system</dd>
-          <dt>Stack</dt><dd>Next.js · TypeScript · PostgreSQL · Neon · Vercel Blob · Claude Code</dd>
-        </dl>
-        <ul class="feats" data-show>
-          <li><svg class="icon"><use href="#i-check"/></svg>Stock, pricing and payment rules run inside PostgreSQL</li>
-          <li><svg class="icon"><use href="#i-check"/></svg>Row-level security: each user sees only what they're allowed to</li>
-          <li><svg class="icon"><use href="#i-check"/></svg>Two-step sign-in, lockout, idle timeout and a full Urdu interface</li>
-        </ul>
-        <details data-show><summary><svg class="icon"><use href="#i-plus"/></svg>Case notes</summary><p>The app connects to the database as a restricted role, so even a bug in the web layer can't bypass the rules. Every requirement in the client's brief is covered by an automated test, and delivery photos are stored privately.</p></details>
-        <a class="btn ghost paintable" href="https://caseggstraders.com" target="_blank" rel="noopener" data-outline data-paint><span data-type>Visit caseggstraders.com</span><svg class="icon"><use href="#i-out"/></svg></a>
-      </div>
-    </article>
-
-    <ul class="index" aria-label="More live projects">
+    <ul class="index" aria-label="Live projects">
+      <li data-build data-name="JSM SHIELD X"><a class="row" href="https://jsmshieldx.com" target="_blank" rel="noopener">
+        <span class="nm" data-type>JSM SHIELD X</span><span class="ds" data-type>Wholesale and dealer platform for a mobile-protection distributor: dealer price levels, phone-model search and Excel bulk orders.</span><span class="wh mono" data-show>Pakistan · Next.js · PostgreSQL</span><span class="dm mono" data-show>jsmshieldx.com<svg class="icon"><use href="#i-out"/></svg></span>
+        <img class="peek" src="images/w/p-jsm.jpg" alt="" width="1100" height="688" loading="lazy"></a></li>
+      <li data-build data-name="Chaudhary &amp; Sons ERP"><a class="row" href="https://caseggstraders.com" target="_blank" rel="noopener">
+        <span class="nm" data-type>Chaudhary &amp; Sons Eggs Traders</span><span class="ds" data-type>ERP for an Islamabad egg wholesaler, with the business rules inside PostgreSQL and a full Urdu interface.</span><span class="wh mono" data-show>Pakistan · Next.js · PostgreSQL</span><span class="dm mono" data-show>caseggstraders.com<svg class="icon"><use href="#i-out"/></svg></span>
+        <img class="peek" src="images/w/p-eggs.jpg" alt="" width="1100" height="688" loading="lazy"></a></li>
       <li data-build data-name="Fast Packages"><a class="row" href="https://fastpackages.com.pk" target="_blank" rel="noopener">
         <span class="nm" data-type>Fast Packages</span><span class="ds" data-type>A 3D tape roll that unrolls and breaks into its layers as you scroll, plus a print preview that sends a WhatsApp quote.</span><span class="wh mono" data-show>Pakistan · Next.js · Three.js</span><span class="dm mono" data-show>fastpackages.com.pk<svg class="icon"><use href="#i-out"/></svg></span>
         <img class="peek" src="images/w/p-fastpackages.jpg" alt="" width="1100" height="688" loading="lazy"></a></li>
@@ -526,6 +540,57 @@ footer{max-width:900px;margin:0 auto;padding:30px var(--gutter) 82.5px;display:f
         <span class="nm" data-type>SalwaDev</span><span class="ds" data-type>The agency I build for.</span><span class="wh mono" data-show>Islamabad · agency</span><span class="dm mono" data-show>salwadev.com<svg class="icon"><use href="#i-out"/></svg></span>
         <img class="peek" src="images/w/p-salwadev.jpg" alt="" width="1100" height="688" loading="lazy"></a></li>
     </ul>
+  </div>
+</section>
+
+<!-- CODE I WRITE: 3D rotating prism of code windows -->
+<section class="scene" id="code" aria-labelledby="code-h">
+  <div class="scene-pin">
+    <div class="wrap scene-grid flip">
+      <div class="scene-copy">
+        <h2 class="title" id="code-h">Code I write</h2>
+        <p class="lede">Simplified examples of patterns from my client projects. Scroll to turn the prism.</p>
+        <ol class="snip-key">
+          <li data-snip="0"><b class="mono">rls.sql</b><span>Each user only ever sees their own rows, enforced by the database itself.</span></li>
+          <li data-snip="1"><b class="mono">actions.ts</b><span>A Next.js server action: validate, check the role, write, revalidate.</span></li>
+          <li data-snip="2"><b class="mono">pricing.sql</b><span>Dealer price levels resolved in one SQL function, not scattered in the UI.</span></li>
+          <li data-snip="3"><b class="mono">scene.ts</b><span>A Three.js scene driven by scroll, like the Fast Packages tape roll.</span></li>
+        </ol>
+      </div>
+      <div class="stage" aria-hidden="true">
+        <div class="prism">
+          <figure class="codewin" data-snip="0"><figcaption class="mono">rls.sql</figcaption><pre><code><span class="k">alter table</span> orders <span class="k">enable row level security</span>;
+
+<span class="k">create policy</span> staff_read <span class="k">on</span> orders
+  <span class="k">for select using</span> (
+    branch_id = <span class="f">current_setting</span>(<span class="s">'app.branch'</span>)::<span class="k">int</span>
+  );</code></pre></figure>
+          <figure class="codewin" data-snip="1"><figcaption class="mono">actions.ts</figcaption><pre><code><span class="s">'use server'</span>;
+<span class="k">export async function</span> <span class="f">addStock</span>(form: FormData) {
+  <span class="k">const</span> user = <span class="k">await</span> <span class="f">requireRole</span>(<span class="s">'stock'</span>);
+  <span class="k">const</span> qty = <span class="f">parseQty</span>(form.<span class="f">get</span>(<span class="s">'qty'</span>));
+  <span class="k">await</span> sql<span class="s">`select add_stock(${user.id}, ${qty})`</span>;
+  <span class="f">revalidatePath</span>(<span class="s">'/stock'</span>);
+}</code></pre></figure>
+          <figure class="codewin" data-snip="2"><figcaption class="mono">pricing.sql</figcaption><pre><code><span class="k">create function</span> <span class="f">price_for</span>(p_item <span class="k">int</span>, p_dealer <span class="k">int</span>)
+<span class="k">returns</span> numeric <span class="k">language</span> sql <span class="k">stable as</span> $$
+  <span class="k">select case</span> d.level
+    <span class="k">when</span> <span class="s">'dealer'</span> <span class="k">then</span> i.dealer_price
+    <span class="k">when</span> <span class="s">'deal'</span>   <span class="k">then</span> i.deal_price
+    <span class="k">else</span> i.list_price <span class="k">end</span>
+  <span class="k">from</span> items i, dealers d
+  <span class="k">where</span> i.id = p_item <span class="k">and</span> d.id = p_dealer;
+$$;</code></pre></figure>
+          <figure class="codewin" data-snip="3"><figcaption class="mono">scene.ts</figcaption><pre><code><span class="k">const</span> roll = <span class="k">new</span> <span class="f">Mesh</span>(tapeGeometry, tapeMaterial);
+<span class="f">addEventListener</span>(<span class="s">'scroll'</span>, () =&gt; {
+  <span class="k">const</span> p = scrollY / (docHeight - innerHeight);
+  roll.rotation.x = p * Math.PI * <span class="n">4</span>;
+  tape.<span class="f">unroll</span>(p);
+});
+renderer.<span class="f">setAnimationLoop</span>(() =&gt; renderer.<span class="f">render</span>(scene, camera));</code></pre></figure>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -570,20 +635,12 @@ footer{max-width:900px;margin:0 auto;padding:30px var(--gutter) 82.5px;display:f
   <div class="wrap">
     <div class="sec-head" data-build data-name="the design heading">
       <h2 class="title" id="design-h" data-type>Before the code, there were posters</h2>
-      <p class="lede" data-type>Print and event work for Riphah International University. The backdrop below went from my Inkscape file to the printed wall at the job fair.</p>
+      <p class="lede" data-type>Print and event work for Riphah International University, designed in Inkscape and Photoshop.</p>
     </div>
     <div class="wall-wrap" data-build data-name="the design wall">
       <div class="wall" id="design-wall" data-show aria-label="Drifting wall of design work: hover a tile to bring it forward"></div>
       <p class="wall-hint" data-show><span class="hand">hover a poster · click to open it full size</span></p>
     </div>
-    <div class="works">
-      <figure class="pair card paintable spot" data-build data-name="artboard to backdrop" data-outline data-paint>
-        <img src="images/w/process-inkscape-backdrop.jpg" alt="Open House and Job Fair backdrop being designed in Inkscape" width="1100" height="547" loading="lazy" data-develop>
-        <span class="arrow" aria-hidden="true" data-show><svg class="icon"><use href="#i-arrow"/></svg></span>
-        <img src="images/w/jobfair-backdrop.jpg" alt="The printed Open House and Job Fair sponsor backdrop at Riphah" width="1080" height="1080" loading="lazy" data-develop style="object-position:center 40%">
-        <figcaption data-show><b>Open House &amp; Job Fair backdrop.</b> Designed in Inkscape, printed and installed for the event.</figcaption>
-      </figure>
-      </div>
   </div>
 </section>
 
@@ -591,8 +648,8 @@ footer{max-width:900px;margin:0 auto;padding:30px var(--gutter) 82.5px;display:f
 <section class="sec" id="awards" aria-labelledby="awards-h">
   <div class="wrap">
     <div class="sec-head" data-build data-name="the awards heading">
-      <h2 class="title" id="awards-h" data-type>A few things on the shelf</h2>
-      <p class="lede" data-type>Shields from organising events at Riphah, and the certificates from four internships.</p>
+      <h2 class="title" id="awards-h" data-type>Recognition</h2>
+      <p class="lede" data-type>Shields from organising events at Riphah, and four internships.</p>
     </div>
     <div class="awards">
       <figure class="award card paintable spot" data-build data-name="the awards" data-outline data-paint><img src="images/w/award-organizer.jpg" alt="Organizer shield from the Sports Desk, Student Services Department" width="684" height="1100" loading="lazy" data-develop><figcaption data-type>Organizer shield · Sports Desk</figcaption></figure>
@@ -601,12 +658,12 @@ footer{max-width:900px;margin:0 auto;padding:30px var(--gutter) 82.5px;display:f
       <figure class="award card paintable spot" data-build data-name="the awards" data-outline data-paint><img src="images/w/awards-shelf.jpg" alt="Shelf of shields and trophies" width="619" height="1100" loading="lazy" data-develop><figcaption data-type>The shelf so far</figcaption></figure>
       <figure class="award card paintable spot" data-build data-name="the awards" data-outline data-paint><img src="images/w/medals.jpg" alt="Gold and silver medals" width="480" height="855" loading="lazy" data-develop><figcaption data-type>Medals</figcaption></figure>
     </div>
-    <div class="certs">
-      <article class="cert card paintable spot" data-build data-name="the certificates" data-outline data-paint><img src="images/w/cert-riphah.jpg" alt="Riphah International University internship certificate" width="619" height="1100" loading="lazy" data-develop><span class="tag" data-show>2023–25</span><h3 data-type>Riphah International University</h3><p data-type>Graphic Designer internship.</p></article>
-      <article class="cert card paintable spot" data-build data-name="the certificates" data-outline data-paint><img src="images/w/cert-ieee.jpg" alt="IEEE Islamabad certificate" width="619" height="1100" loading="lazy" data-develop><span class="tag" data-show>3 months</span><h3 data-type>IEEE-ISB</h3><p data-type>Certificates and recognition.</p></article>
-      <article class="cert card paintable spot" data-build data-name="the certificates" data-outline data-paint><img src="images/w/cert-insider.jpg" alt="Insider.pk internship certificate" width="619" height="1100" loading="lazy" data-develop><span class="tag" data-show>3 months</span><h3 data-type>Insider.pk</h3><p data-type>Graphic Designer internship, with recommendation.</p></article>
-      <article class="cert card paintable spot" data-build data-name="the certificates" data-outline data-paint><img src="images/w/cert-ecopack.jpg" alt="EcoPack Ltd SAP B1 trainee certificate" width="619" height="1100" loading="lazy" data-develop><span class="tag" data-show>3 months</span><h3 data-type>EcoPack Ltd</h3><p data-type>SAP Business One trainee.</p></article>
-    </div>
+    <dl class="stack certlist" data-build data-name="the certificates">
+      <div data-show><dt class="mono">2023–25</dt><dd>Riphah International University · Graphic Designer internship</dd></div>
+      <div data-show><dt class="mono">3 months</dt><dd>EcoPack Ltd · SAP Business One trainee</dd></div>
+      <div data-show><dt class="mono">3 months</dt><dd>Insider.pk · Graphic Designer internship, with recommendation</dd></div>
+      <div data-show><dt class="mono">3 months</dt><dd>IEEE-ISB · certificates and recognition</dd></div>
+    </dl>
   </div>
 </section>
 
@@ -905,7 +962,7 @@ function initGlobe(){
   var seg=[];for(var a=0;a<N;a+=small?3:2){var best=-1,bd=1e9;for(var b=a+1;b<Math.min(N,a+40);b++){var dx=v[a][0]-v[b][0],dy=v[a][1]-v[b][1],dz=v[a][2]-v[b][2],d=dx*dx+dy*dy+dz*dz;if(d<bd){bd=d;best=b;}}
     if(best>0&&bd<2.2)seg.push(v[a][0],v[a][1],v[a][2],v[best][0],v[best][1],v[best][2]);}
   var lg=new THREE.BufferGeometry();lg.setAttribute('position',new THREE.BufferAttribute(new Float32Array(seg),3));
-  globe.add(new THREE.LineSegments(lg,new THREE.LineBasicMaterial({color:0xc6ff3d,transparent:true,opacity:.16})));
+  globe.add(new THREE.LineSegments(lg,new THREE.LineBasicMaterial({color:0x5ee7ff,transparent:true,opacity:.16})));
   globe.position.set(small?0:7,small?6:1,0);scene.add(globe);
   var t=0,mx=0,my=0,scr=0,ts=0,run=true;
   addEventListener('mousemove',function(e){mx=e.clientX/innerWidth*2-1;my=-(e.clientY/innerHeight)*2+1;},{passive:true});
@@ -931,14 +988,37 @@ function initGlobe(){
   Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});
 })();
 </script>
+<script>
+/* 3D scroll scenes: progress through each pinned section drives the transforms */
+(function(){
+  var still=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var st=document.getElementById('stack'),cd=document.getElementById('code');
+  var plates=[].slice.call(st.querySelectorAll('.plate')),lkeys=[].slice.call(st.querySelectorAll('.layer-key li'));
+  var prism=cd.querySelector('.prism'),wins=[].slice.call(cd.querySelectorAll('.codewin')),skeys=[].slice.call(cd.querySelectorAll('.snip-key li'));
+  var R=0;function layout(){R=Math.round(prism.offsetWidth/2/Math.tan(Math.PI/4))+30;wins.forEach(function(w,i){w.style.transform='rotateY('+(i*90)+'deg) translateZ('+R+'px)';});}
+  layout();addEventListener('resize',layout);
+  function prog(sec){var r=sec.getBoundingClientRect(),span=sec.offsetHeight-innerHeight;return span>0?Math.min(1,Math.max(0,-r.top/span)):0;}
+  var ticking=false;
+  function draw(){ticking=false;
+    var p=still?0.66:prog(st),e=p<.5?2*p*p:1-Math.pow(-2*p+2,2)/2,gap=16+e*78,active=Math.min(3,Math.floor(p*4.2));
+    plates.forEach(function(pl){var i=+pl.dataset.layer;pl.style.transform='translateZ('+((i-1.5)*gap)+'px)';pl.classList.toggle('on',i===3-active);});
+    lkeys.forEach(function(li){li.classList.toggle('on',+li.dataset.layer===3-active);});
+    st.querySelector('.stack3d').style.transform='rotateX('+(58-e*8)+'deg) rotateZ('+(-38+e*10)+'deg)';
+    var q=still?0:prog(cd),t=q*3.0001,b=Math.min(3,Math.floor(t)),f=t-b,sm=f<.4?0:f>.75?1:((f-.4)/.35)*((f-.4)/.35)*(3-2*((f-.4)/.35)),pos=Math.min(3,b+sm),k=Math.min(3,Math.round(pos));
+    prism.style.transform='translateZ('+(-R)+'px) rotateY('+(-pos*90)+'deg)';
+    wins.forEach(function(w,i){w.classList.toggle('on',i===k);});skeys.forEach(function(li){li.classList.toggle('on',+li.dataset.snip===k);});
+  }
+  addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(draw);}},{passive:true});draw();
+})();
+</script>
 <script type="module">
 import { mountDitherVeil } from './js/dither-veil.js';
 const pic = document.querySelector('.portrait .pic'), veil = pic && pic.querySelector('.veil');
 if (veil) {
   const opts = {
     src: 'images/w/portrait.png', imageEl: pic.querySelector('img'), fit: 'cover', pattern: 'floyd', pixelSize: 2,
-    inkColor: '#07080a', paperColor: '#c6ff3d', contrast: 1.35, brightness: 0.2,
-    revealRadius: 110, softness: 0.6, linger: 1.2, rimColor: '#2ef0a6', rim: 0.3,
+    inkColor: '#060809', paperColor: '#5ee7ff', contrast: 1.35, brightness: 0.2,
+    revealRadius: 110, softness: 0.6, linger: 1.2, rimColor: '#d6f9ff', rim: 0.25,
     wander: true, clickBurst: true
   };
   const ok = () => { veil.classList.add('ready'); pic.classList.add('veiled'); };
