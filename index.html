@@ -4,7 +4,7 @@
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
 <title>Farhan Ahmed | Portfolio</title>
-<meta name="description" content="Farhan Ahmed — Designer, Developer & SAP Consultant."/>
+<meta name="description" content="Farhan Ahmed — Full-Stack Developer (Next.js, PostgreSQL, Vercel) building ERP systems, wholesale platforms and websites for clients in Pakistan, the USA, the UK and Palestine."/>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Barlow+Condensed:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
 
 <style>
@@ -386,7 +386,8 @@ footer{border-top:1px solid var(--border2);padding:24px 7vw;display:flex;justify
   #about{grid-template-columns:1fr;}
   .about-img-col{min-height:340px;}
   .proj-grid{grid-template-columns:1fr 1fr;}
-  .proj-grid .pc:first-child{grid-column:1;}
+  .proj-grid .pc:first-child{grid-column:span 2;grid-row:auto;aspect-ratio:16/10;}
+  .proj-grid .pc:last-child{grid-column:span 2;aspect-ratio:16/10;}
   #contact{grid-template-columns:1fr;}
   .stats-band{grid-template-columns:repeat(2,1fr);}
   .gal-strip{flex-wrap:wrap;}
@@ -403,6 +404,28 @@ footer{border-top:1px solid var(--border2);padding:24px 7vw;display:flex;justify
   .stats-band{grid-template-columns:1fr 1fr;}
   .cta-band{flex-direction:column;}
   #contact{gap:40px;}
+}
+
+/* EXPERIENCE + PROJECT DESCRIPTIONS (2026 update) */
+#design-work{padding:100px 7vw;}
+#experience{padding:100px 7vw;background:var(--bk2);position:relative;}
+.xp-list{border-top:1px solid var(--border2);}
+.xp-row{display:grid;grid-template-columns:200px 1fr;gap:32px;padding:28px 0;border-bottom:1px solid var(--border2);}
+.xp-date{font-family:var(--font-cond);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--g);padding-top:4px;}
+.xp-body h3{font-family:var(--font-display);font-size:clamp(22px,2.4vw,30px);letter-spacing:.03em;color:var(--wh);font-weight:400;}
+.xp-org{font-family:var(--font-cond);font-size:14px;letter-spacing:.06em;color:var(--wh);opacity:.8;margin:2px 0 8px;}
+.xp-body p{font-size:14px;font-weight:300;color:var(--mu);line-height:1.7;max-width:760px;}
+@media(min-width:961px){
+  .proj-grid .pc:first-child{grid-row:span 2;aspect-ratio:auto;}
+  .proj-grid .pc:last-child{grid-column:span 2;aspect-ratio:auto;}
+  .proj-grid .pc:first-child img,.proj-grid .pc:last-child img{position:absolute;inset:0;}
+}
+.pc-desc{font-size:12.5px;font-weight:300;color:rgba(240,240,240,.78);line-height:1.5;margin-top:6px;max-width:520px;}
+.pc-overlay{background:linear-gradient(to top,rgba(0,0,0,.92) 0%,rgba(0,0,0,.55) 45%,transparent 75%);}
+@media(max-width:600px){
+  .xp-row{grid-template-columns:1fr;gap:6px;}
+  .proj-grid .pc:first-child,.proj-grid .pc:last-child{grid-row:auto;grid-column:auto;aspect-ratio:16/10;}
+  #experience,#design-work{padding:70px 6vw 30px;}
 }
 </style>
 </head>
@@ -433,7 +456,8 @@ footer{border-top:1px solid var(--border2);padding:24px 7vw;display:flex;justify
     <a href="#hero">Home</a>
     <a href="#about">About</a>
     <a href="#services">Services</a>
-    <a href="#projects">Portfolio</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
     <a href="#gallery">Gallery</a>
     <a href="#certifications">Certs</a>
     <a href="#contact">Contact</a>
@@ -450,13 +474,13 @@ footer{border-top:1px solid var(--border2);padding:24px 7vw;display:flex;justify
     <h1 class="hero-h1 rv">Farhan<br><span class="accent">Ahmed.</span></h1>
     <p class="hero-sub rv">A Professional <span id="typed-span" style="color:var(--g)"></span><span id="typed-cur" style="color:var(--g);animation:blink .7s step-end infinite">|</span><br>based in Pakistan.</p>
     <div class="hero-btns rv">
-      <a class="btn-solid" href="resume/Farhan Ahmed Resume FE.pdf" download>Download CV</a>
+      <a class="btn-solid" href="resume/Farhan-Ahmed-CV.pdf" download>Download CV</a>
       <a class="btn-outline" href="#projects">My Work</a>
     </div>
     <div class="hero-stats rv">
       <div class="hs"><span class="hs-n" data-count="3">0</span><span class="hs-l">Years Exp</span></div>
-      <div class="hs"><span class="hs-n" data-count="20">0</span><span class="hs-l">Projects</span></div>
-      <div class="hs"><span class="hs-n" data-count="4">0</span><span class="hs-l">Internships</span></div>
+      <div class="hs"><span class="hs-n" data-count="7">0</span><span class="hs-l">Live Client Sites</span></div>
+      <div class="hs"><span class="hs-n" data-count="4">0</span><span class="hs-l">Countries Served</span></div>
     </div>
   </div>
   <div class="hero-right">
@@ -482,18 +506,18 @@ footer{border-top:1px solid var(--border2);padding:24px 7vw;display:flex;justify
 <!-- MARQUEE -->
 <div class="marquee-wrap">
   <div class="marquee-track">
-    <span class="marquee-item">GRAPHIC DESIGN</span><span class="marquee-dot">✦</span>
-    <span class="marquee-item">FRONT-END DEV</span><span class="marquee-dot">✦</span>
-    <span class="marquee-item">SAP BUSINESS ONE</span><span class="marquee-dot">✦</span>
+    <span class="marquee-item">NEXT.JS</span><span class="marquee-dot">✦</span>
+    <span class="marquee-item">POSTGRESQL</span><span class="marquee-dot">✦</span>
+    <span class="marquee-item">VERCEL</span><span class="marquee-dot">✦</span>
+    <span class="marquee-item">ERP SYSTEMS</span><span class="marquee-dot">✦</span>
     <span class="marquee-item">UI/UX DESIGN</span><span class="marquee-dot">✦</span>
-    <span class="marquee-item">BRAND IDENTITY</span><span class="marquee-dot">✦</span>
-    <span class="marquee-item">CREATIVE DIRECTION</span><span class="marquee-dot">✦</span>
-    <span class="marquee-item">GRAPHIC DESIGN</span><span class="marquee-dot">✦</span>
-    <span class="marquee-item">FRONT-END DEV</span><span class="marquee-dot">✦</span>
     <span class="marquee-item">SAP BUSINESS ONE</span><span class="marquee-dot">✦</span>
+    <span class="marquee-item">NEXT.JS</span><span class="marquee-dot">✦</span>
+    <span class="marquee-item">POSTGRESQL</span><span class="marquee-dot">✦</span>
+    <span class="marquee-item">VERCEL</span><span class="marquee-dot">✦</span>
+    <span class="marquee-item">ERP SYSTEMS</span><span class="marquee-dot">✦</span>
     <span class="marquee-item">UI/UX DESIGN</span><span class="marquee-dot">✦</span>
-    <span class="marquee-item">BRAND IDENTITY</span><span class="marquee-dot">✦</span>
-    <span class="marquee-item">CREATIVE DIRECTION</span><span class="marquee-dot">✦</span>
+    <span class="marquee-item">SAP BUSINESS ONE</span><span class="marquee-dot">✦</span>
   </div>
 </div>
 
@@ -502,31 +526,31 @@ footer{border-top:1px solid var(--border2);padding:24px 7vw;display:flex;justify
   <div class="about-img-col rv2">
     <img src="images/1729978838384.jpg" alt="About Farhan" onerror="this.style.background='#1a1a1a';this.style.minHeight='560px';this.removeAttribute('src')">
     <div class="exp-badge">
-      <span class="big">06</span>
+      <span class="big">03+</span>
       <span class="small">Years of<br>Experience</span>
     </div>
   </div>
   <div class="about-text-col">
     <div class="sec-eyebrow rv">About Me</div>
     <h2 class="sec-h2 rv">Read About My <span>Life Story!</span></h2>
-    <p class="sec-p rv">I'm a Computer Science graduate with a multidimensional skill set spanning front-end development, graphic design, and SAP Business One consulting. I build experiences that bridge technology and aesthetics.</p>
-    <p class="sec-p rv">This portfolio isn't just a showcase — it's a statement about how I think: systematically, creatively, and always with detail that transforms the functional into the unforgettable.</p>
+    <p class="sec-p rv">I'm a Full-Stack Developer at SalwaDev Technologies in Islamabad. I build and deploy production web applications with Next.js, PostgreSQL and Vercel: ERP systems, wholesale and dealer platforms, online stores and company websites for clients in Pakistan, the USA, the UK and Palestine.</p>
+    <p class="sec-p rv">I handle the whole project: turning the client's brief into requirements, designing the database, building secure sign-in and staff roles, testing, going live on the client's domain and handing over guides. Before web development I trained Computer Vision and pricing models as an AI Engineer, supported SAP Business One, and worked as a graphic designer, so I care about both how a system works and how it looks.</p>
     <div class="skill-list rv">
       <div class="sk-row">
-        <div class="sk-top"><span>Graphic Design &amp; UI/UX</span><span class="pc">92%</span></div>
-        <div class="sk-track"><div class="sk-fill" style="width:92%"></div></div>
+        <div class="sk-top"><span>Next.js / React / TypeScript</span><span class="pc">90%</span></div>
+        <div class="sk-track"><div class="sk-fill" style="width:90%"></div></div>
       </div>
       <div class="sk-row">
-        <div class="sk-top"><span>HTML / CSS</span><span class="pc">85%</span></div>
+        <div class="sk-top"><span>PostgreSQL</span><span class="pc">85%</span></div>
         <div class="sk-track"><div class="sk-fill" style="width:85%"></div></div>
       </div>
       <div class="sk-row">
-        <div class="sk-top"><span>PHP</span><span class="pc">65%</span></div>
-        <div class="sk-track"><div class="sk-fill" style="width:65%"></div></div>
+        <div class="sk-top"><span>Vercel Deployment</span><span class="pc">85%</span></div>
+        <div class="sk-track"><div class="sk-fill" style="width:85%"></div></div>
       </div>
       <div class="sk-row">
-        <div class="sk-top"><span>SAP Business One</span><span class="pc">70%</span></div>
-        <div class="sk-track"><div class="sk-fill" style="width:70%"></div></div>
+        <div class="sk-top"><span>UI/UX &amp; Graphic Design</span><span class="pc">90%</span></div>
+        <div class="sk-track"><div class="sk-fill" style="width:90%"></div></div>
       </div>
     </div>
     <div style="margin-top:32px;display:flex;gap:14px;" class="rv">
@@ -547,27 +571,27 @@ footer{border-top:1px solid var(--border2);padding:24px 7vw;display:flex;justify
   </div>
   <div class="service-cards rv">
     <div class="sv-card">
-      <span class="sv-icon">◈</span>
-      <h3>UI / UX Design</h3>
-      <p>Crafting intuitive, pixel-perfect interfaces that balance aesthetics with usability across web and mobile.</p>
+      <span class="sv-icon">⌥</span>
+      <h3>Full-Stack Web Apps</h3>
+      <p>Fast, responsive web applications built with Next.js, React and TypeScript, deployed on Vercel with your own domain.</p>
       <div class="sv-num">01</div>
     </div>
     <div class="sv-card">
-      <span class="sv-icon">⌥</span>
-      <h3>Front-End Dev</h3>
-      <p>Building responsive, performant websites using modern HTML, CSS, JavaScript and frameworks.</p>
+      <span class="sv-icon">⬡</span>
+      <h3>ERP &amp; Business Systems</h3>
+      <p>Inventory, sales, dealer pricing, payments and reports on PostgreSQL, with staff roles, secure sign-in and backups.</p>
       <div class="sv-num">02</div>
     </div>
     <div class="sv-card">
-      <span class="sv-icon">✦</span>
-      <h3>Brand Identity</h3>
-      <p>Creating cohesive visual identities — logos, color systems, and brand guidelines that stick.</p>
+      <span class="sv-icon">◈</span>
+      <h3>Websites &amp; Online Stores</h3>
+      <p>Company websites, restaurant sites and stores with product catalogues, online ordering and WhatsApp enquiries.</p>
       <div class="sv-num">03</div>
     </div>
     <div class="sv-card">
-      <span class="sv-icon">⬡</span>
-      <h3>SAP Business One</h3>
-      <p>Associate SAP B1 Consultant with hands-on ERP implementation and business process optimization.</p>
+      <span class="sv-icon">✦</span>
+      <h3>UI/UX &amp; SAP B1 Support</h3>
+      <p>Clean interface and brand design, plus SAP Business One user support, data and inventory records.</p>
       <div class="sv-num">04</div>
     </div>
   </div>
@@ -580,63 +604,141 @@ footer{border-top:1px solid var(--border2);padding:24px 7vw;display:flex;justify
   <div class="sb-item"><span class="sb-n" data-count="30">0</span><span class="sb-l">Awards</span></div>
   <div class="sb-item"><span class="sb-n" data-count="3">0</span><span class="sb-l">Years Experience</span></div>
 </div>
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="proj-header rv">
+    <div>
+      <div class="sec-eyebrow">Career</div>
+      <h2 class="sec-h2">Work <span>Experience</span></h2>
+    </div>
+    <a class="btn-outline" href="resume/Farhan-Ahmed-CV.pdf" download>Download CV ↓</a>
+  </div>
+  <div class="xp-list rv">
+    <div class="xp-row">
+      <div class="xp-date">Feb 2026 – Present</div>
+      <div class="xp-body"><h3>Web Developer</h3><div class="xp-org">SalwaDev Technologies · Islamabad</div><p>Build and deploy full-stack client systems with Next.js, PostgreSQL and Vercel, from the client brief to going live: ERP, wholesale platforms, stores and company websites.</p></div>
+    </div>
+    <div class="xp-row">
+      <div class="xp-date">Feb 2024 – Present</div>
+      <div class="xp-body"><h3>IT Manager (Part-time)</h3><div class="xp-org">Fast Packages · Rawalpindi</div><p>Rebuilt fastpackages.com.pk with a 3D product showcase, built internal tools such as a tape-rate calculator, and manage the company network.</p></div>
+    </div>
+    <div class="xp-row">
+      <div class="xp-date">Jun 2025 – Oct 2025</div>
+      <div class="xp-body"><h3>SAP B1 Intern</h3><div class="xp-org">EcoPack Ltd · Hattar Industrial Estate</div><p>Supported SAP Business One users, maintained business data, reports and inventory records, and took part in system testing.</p></div>
+    </div>
+    <div class="xp-row">
+      <div class="xp-date">Oct 2023 – Jan 2025</div>
+      <div class="xp-body"><h3>Graphic Designer (Internship)</h3><div class="xp-org">Riphah International University · Islamabad</div><p>Designed posters, banners, logos and social media assets for university events and promotions.</p></div>
+    </div>
+    <div class="xp-row">
+      <div class="xp-date">Jan 2023 – Dec 2024</div>
+      <div class="xp-body"><h3>AI Engineer</h3><div class="xp-org">Alpha Network (SMC) Pvt Ltd · Islamabad</div><p>Trained and fine-tuned Computer Vision models and built dynamic pricing and automated bargaining models.</p></div>
+    </div>
+  </div>
+</section>
+
 <!-- PROJECTS -->
 <section id="projects">
   <div class="proj-header rv">
     <div>
-      <div class="sec-eyebrow">Portfolio</div>
-      <h2 class="sec-h2">Our <span>Tech Projects</span></h2>
+      <div class="sec-eyebrow">Live Client Work</div>
+      <h2 class="sec-h2">Tech <span>Projects</span></h2>
     </div>
-    <a class="btn-outline" href="#gallery">View All →</a>
+    <a class="btn-outline" href="#design-work">Design Work →</a>
   </div>
-  
+
   <div class="proj-grid rv">
-    
-    <!-- Project 1: LoopmTech -->
-    <a href="https://loopmtech.com" target="_blank" class="pc">
-      <img src="images/loop.PNG" alt="LoopmTech" onerror="this.style.background='#1a1a1a';this.style.minHeight='200px';this.removeAttribute('src')">
+
+    <a href="https://jsmshieldx.com" target="_blank" rel="noopener" class="pc">
+      <img src="images/jsmshieldx.jpg" alt="JSM SHIELD X website" loading="lazy" onerror="this.style.background='#1a1a1a';this.style.minHeight='200px';this.removeAttribute('src')">
       <div class="pc-overlay">
-        <span class="pc-tag">Web Development · IT Solutions</span>
-        <span class="pc-title">LoopmTech</span>
+        <span class="pc-tag">Wholesale Platform · Pakistan</span>
+        <span class="pc-title">JSM SHIELD X</span>
+        <span class="pc-desc">Dealer price levels, phone model finder, Excel bulk orders, stock history and staff roles.</span>
       </div>
       <div class="pc-arrow">
         <span class="view-text">Visit Site</span>
         <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
       </div>
     </a>
-
-    <!-- Project 2: AccuBuild Estimate -->
-    <a href="https://accubuildestimate.com" target="_blank" class="pc">
-      <img src="images/accu.PNG" alt="AccuBuild Estimate" onerror="this.style.background='#1a1a1a';this.style.minHeight='200px';this.removeAttribute('src')">
+    <a href="https://caseggstraders.com" target="_blank" rel="noopener" class="pc">
+      <img src="images/eggflow.png" alt="Chaudhary &amp; Sons Eggs Traders website" loading="lazy" onerror="this.style.background='#1a1a1a';this.style.minHeight='200px';this.removeAttribute('src')">
       <div class="pc-overlay">
-        <span class="pc-tag">SaaS · Construction Tech</span>
-        <span class="pc-title">AccuBuild Estimate</span>
+        <span class="pc-tag">ERP System · Pakistan</span>
+        <span class="pc-title">Chaudhary &amp; Sons Eggs Traders</span>
+        <span class="pc-desc">Stock, sales and payments ERP with two-step sign-in and an English/Urdu interface.</span>
       </div>
       <div class="pc-arrow">
         <span class="view-text">Visit Site</span>
         <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
       </div>
     </a>
-
-    <!-- Project 3: Fast Packages -->
-    <a href="https://fastpackages.com.pk" target="_blank" class="pc">
-      <img src="images/fast.PNG" alt="Fast Packages" onerror="this.style.background='#1a1a1a';this.style.minHeight='200px';this.removeAttribute('src')">
+    <a href="https://fastpackages.com.pk" target="_blank" rel="noopener" class="pc">
+      <img src="images/fastpackages-2026.jpg" alt="Fast Packages website" loading="lazy" onerror="this.style.background='#1a1a1a';this.style.minHeight='200px';this.removeAttribute('src')">
       <div class="pc-overlay">
-        <span class="pc-tag">E-Commerce · Logistics</span>
+        <span class="pc-tag">Company Website · Pakistan</span>
         <span class="pc-title">Fast Packages</span>
+        <span class="pc-desc">3D scroll-driven tape showcase with a custom-print preview and WhatsApp quotes.</span>
       </div>
       <div class="pc-arrow">
         <span class="view-text">Visit Site</span>
         <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
       </div>
     </a>
-
-    <!-- Project 4: Salwa Dev -->
-    <a href="https://salwadev.com" target="_blank" class="pc">
-      <img src="images/salwa.PNG" alt="Salwa Dev" onerror="this.style.background='#1a1a1a';this.style.minHeight='200px';this.removeAttribute('src')">
+    <a href="https://eatshyans.com" target="_blank" rel="noopener" class="pc">
+      <img src="images/shyans-kitchen.jpg" alt="Shyan's Kitchen website" loading="lazy" onerror="this.style.background='#1a1a1a';this.style.minHeight='200px';this.removeAttribute('src')">
       <div class="pc-overlay">
-        <span class="pc-tag">Software Agency · Portfolio</span>
+        <span class="pc-tag">Restaurant Website · USA</span>
+        <span class="pc-title">Shyan's Kitchen</span>
+        <span class="pc-desc">Indian &amp; Pakistani restaurant site with 110+ dishes, specials, events and online ordering.</span>
+      </div>
+      <div class="pc-arrow">
+        <span class="view-text">Visit Site</span>
+        <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </div>
+    </a>
+    <a href="https://athrple.com" target="_blank" rel="noopener" class="pc">
+      <img src="images/athr.jpg" alt="ATHR website" loading="lazy" onerror="this.style.background='#1a1a1a';this.style.minHeight='200px';this.removeAttribute('src')">
+      <div class="pc-overlay">
+        <span class="pc-tag">Clothing Store · Palestinian-founded</span>
+        <span class="pc-title">ATHR</span>
+        <span class="pc-desc">Premium hoodie brand store with catalogue, wishlist, cart and an English/Arabic story.</span>
+      </div>
+      <div class="pc-arrow">
+        <span class="view-text">Visit Site</span>
+        <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </div>
+    </a>
+    <a href="https://accubuildestimate.com" target="_blank" rel="noopener" class="pc">
+      <img src="images/accu.PNG" alt="AccuBuild Estimate website" loading="lazy" onerror="this.style.background='#1a1a1a';this.style.minHeight='200px';this.removeAttribute('src')">
+      <div class="pc-overlay">
+        <span class="pc-tag">Company Website · UK</span>
+        <span class="pc-title">AccuBuild Estimate</span>
+        <span class="pc-desc">Construction estimating company site presenting services and taking quote enquiries.</span>
+      </div>
+      <div class="pc-arrow">
+        <span class="view-text">Visit Site</span>
+        <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </div>
+    </a>
+    <a href="https://loopmtech.com" target="_blank" rel="noopener" class="pc">
+      <img src="images/loop.PNG" alt="LoopM Technologies website" loading="lazy" onerror="this.style.background='#1a1a1a';this.style.minHeight='200px';this.removeAttribute('src')">
+      <div class="pc-overlay">
+        <span class="pc-tag">Company Website · Pakistan</span>
+        <span class="pc-title">LoopM Technologies</span>
+        <span class="pc-desc">Responsive website for a software and technology company.</span>
+      </div>
+      <div class="pc-arrow">
+        <span class="view-text">Visit Site</span>
+        <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </div>
+    </a>
+    <a href="https://salwadev.com" target="_blank" rel="noopener" class="pc">
+      <img src="images/salwa.PNG" alt="SalwaDev website" loading="lazy" onerror="this.style.background='#1a1a1a';this.style.minHeight='200px';this.removeAttribute('src')">
+      <div class="pc-overlay">
+        <span class="pc-tag">Software Agency · Pakistan</span>
         <span class="pc-title">SalwaDev</span>
+        <span class="pc-desc">Agency site for SalwaDev Technologies, where I work as a full-stack developer.</span>
       </div>
       <div class="pc-arrow">
         <span class="view-text">Visit Site</span>
@@ -646,12 +748,12 @@ footer{border-top:1px solid var(--border2);padding:24px 7vw;display:flex;justify
 
   </div>
 </section>
-<!-- PROJECTS -->
-<section id="projects">
+<!-- DESIGN WORK -->
+<section id="design-work">
   <div class="proj-header rv">
     <div>
-      <div class="sec-eyebrow">Portfolio</div>
-      <h2 class="sec-h2">Our <span>Portfolio</span></h2>
+      <div class="sec-eyebrow">Graphic Design</div>
+      <h2 class="sec-h2">Design <span>Portfolio</span></h2>
     </div>
     <a class="btn-outline" href="#gallery">View All →</a>
   </div>
@@ -721,7 +823,7 @@ footer{border-top:1px solid var(--border2);padding:24px 7vw;display:flex;justify
 <div class="cta-band rv">
   <div>
     <h2>I'm Available for<br>Freelancing</h2>
-    <p>Open to exciting opportunities in design, development, and consulting.</p>
+    <p>Open to full-time roles and freelance projects in full-stack web development.</p>
   </div>
   <a class="btn-dark" href="https://mail.google.com/mail/?view=cm&fs=1&to=farhan.riphah21@gmail.com">Hire Me Now</a>
 </div>
@@ -731,7 +833,7 @@ footer{border-top:1px solid var(--border2);padding:24px 7vw;display:flex;justify
   <div class="contact-left">
     <div class="sec-eyebrow rv">Get In Touch</div>
     <h2 class="rv">Let's Work <span>Together.</span></h2>
-    <p class="rv">Open to exciting opportunities across design, front-end development, and SAP consulting. Let's build something great.</p>
+    <p class="rv">Open to full-time roles and freelance projects: web applications, ERP and business systems, and company websites. Let's build something great.</p>
     <div class="contact-links rv">
       <a class="cl-item" href="mailto:farhan.riphah21@gmail.com">
         <div class="cl-icon">✉</div>
@@ -756,17 +858,17 @@ footer{border-top:1px solid var(--border2);padding:24px 7vw;display:flex;justify
     <div class="terminal">
       <div class="t-bar"><div class="dot d1"></div><div class="dot d2"></div><div class="dot d3"></div></div>
       <div class="t-line"><span class="prompt">fa@portfolio:~$ </span><span class="cmd">whoami</span></div>
-      <div class="t-line"><span class="out">Farhan Ahmed — Designer · Developer · SAP Consultant</span></div>
+      <div class="t-line"><span class="out">Farhan Ahmed — Full-Stack Developer · Next.js · PostgreSQL</span></div>
       <div class="t-line"><span class="prompt">fa@portfolio:~$ </span><span class="cmd">status</span></div>
       <div class="t-line"><span class="out" style="color:var(--g)">OPEN TO WORK — Available now</span></div>
       <div class="t-line"><span class="prompt">fa@portfolio:~$ </span><span class="cmd">skills --list</span></div>
-      <div class="t-line"><span class="out">[ UI/UX ] [ Front-End ] [ SAP B1 ] [ Branding ]</span></div>
+      <div class="t-line"><span class="out">[ Next.js ] [ PostgreSQL ] [ Vercel ] [ UI/UX ] [ SAP B1 ]</span></div>
       <div class="t-line"><span class="prompt">fa@portfolio:~$ </span><span class="cmd">contact --email</span></div>
       <div class="t-line"><span class="out" style="color:var(--g)">farhan.riphah21@gmail.com</span></div>
       <div class="t-line"><span class="prompt" style="animation:blink .7s step-end infinite">█</span></div>
     </div>
     <div style="margin-top:24px;">
-      <a class="btn-solid" href="resume/Farhan Ahmed Resume FE.pdf" download style="display:inline-block">↓ Download Resume</a>
+      <a class="btn-solid" href="resume/Farhan-Ahmed-CV.pdf" download style="display:inline-block">↓ Download Resume</a>
     </div>
   </div>
 </section>
@@ -774,7 +876,7 @@ footer{border-top:1px solid var(--border2);padding:24px 7vw;display:flex;justify
 </main>
 
 <footer>
-  <div class="fl">© 2025 Farhan Ahmed — All Rights Reserved</div>
+  <div class="fl">© 2026 Farhan Ahmed — All Rights Reserved</div>
   <div class="visitor-tag">Unique Visitors: <span id="visitor-count">—</span></div>
 </footer>
 
@@ -823,7 +925,7 @@ musicBtn.addEventListener('click',()=>{
 });
 
 /* ─── TYPING ─── */
-const phrases=['Web Developer','Graphic Designer','UI/UX Designer','SAP B1 Consultant','Creative Thinker'];
+const phrases=['Full-Stack Developer','Next.js Developer','ERP Systems Builder','UI/UX Designer','SAP B1 Specialist'];
 const tSpan=document.getElementById('typed-span');
 let pi=0,ci=0,del=false;
 function typeLoop(){
