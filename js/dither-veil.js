@@ -282,13 +282,18 @@ export async function mountDitherVeil(container, opts = {}) {
   const wake = () => { if (raf || !visible) return; last = performance.now(); raf = requestAnimationFrame(frame); };
 
   await new Promise((resolve, reject) => {
-    const img = new Image(); img.crossOrigin = 'anonymous'; img.decoding = 'async';
-    img.onload = () => {
+    const use = img => {
       image = img; imageTexture.image = img;
       try { const edge = measureEdge(samplerContext, img); viewUniforms.uMatte.value = edge.matte; viewUniforms.uKey.value = edge.plain ? 1 : 0; } catch (e) {}
       introStart = performance.now(); resolve();
     };
-    img.onerror = reject; img.src = s.src;
+    /* reuse an <img> already on the page (same-origin): no second download */
+    const el = s.imageEl;
+    if (el && el.complete && el.naturalWidth) return use(el);
+    if (el) { el.addEventListener('load', () => use(el), { once: true }); el.addEventListener('error', reject, { once: true }); return; }
+    const img = new Image();
+    if (!/^(\.|\/|[^:]+$)/.test(s.src) && new URL(s.src, location.href).origin !== location.origin) img.crossOrigin = 'anonymous';
+    img.decoding = 'async'; img.onload = () => use(img); img.onerror = reject; img.src = s.src;
   });
 
   const locate = e => { const r = container.getBoundingClientRect(); pointer.x = e.clientX - r.left; pointer.y = e.clientY - r.top; pointer.placed = true; };

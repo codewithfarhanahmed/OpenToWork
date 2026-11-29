@@ -936,7 +936,7 @@ import { mountDitherVeil } from './js/dither-veil.js';
 const pic = document.querySelector('.portrait .pic'), veil = pic && pic.querySelector('.veil');
 if (veil) {
   const opts = {
-    src: 'images/w/portrait.png', fit: 'cover', pattern: 'floyd', pixelSize: 2,
+    src: 'images/w/portrait.png', imageEl: pic.querySelector('img'), fit: 'cover', pattern: 'floyd', pixelSize: 2,
     inkColor: '#07080a', paperColor: '#c6ff3d', contrast: 1.35, brightness: 0.2,
     revealRadius: 110, softness: 0.6, linger: 1.2, rimColor: '#2ef0a6', rim: 0.3,
     wander: true, clickBurst: true
