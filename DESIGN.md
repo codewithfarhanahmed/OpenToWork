@@ -1,350 +1,457 @@
 ---
-name: Farhan Ahmed · OpenToWork
-description: A Pakistani truck painted panel by panel by a workshop crew; one person as designer and engineer.
+name: Farhan Ahmed · Full-Stack Developer
+description: A graphite developer portfolio with one acid-green accent, built in front of the visitor by five acid worker cursors.
 colors:
-  gold: "#ffc72c"
-  gold-hi: "#fff1bf"
-  red: "#c8102e"
-  green: "#0b7a5c"
-  green-deep: "#075340"
-  saffron: "#f07c12"
-  pink: "#e8649a"
-  sky: "#3fb6e8"
-  lacquer: "#0a1a3f"
-  lacquer-2: "#12295e"
-  lacquer-3: "#1b3878"
-  cream: "#f6eedc"
-  cream-2: "#e9dcc0"
-  ink: "#1a1210"
-  plate-white: "#fbfaf6"
-  road: "#23262d"
+  bg: "#07080a"
+  surface: "#0d0f12"
+  surface-2: "#13161b"
+  surface-3: "#1a1e25"
+  line: "rgba(255,255,255,.08)"
+  line-2: "rgba(255,255,255,.14)"
+  text: "#ededef"
+  muted: "#a0a3ab"
+  dim: "#8a8e98"
+  glow: "#ffffff"
+  glow-soft: "rgba(255,255,255,.14)"
+  acid: "#c6ff3d"
+  acid-2: "#8dff5c"
+  acid-3: "#2ef0a6"
+  acid-soft: "rgba(198,255,61,.16)"
+  live: "#c6ff3d"
+  mark-ink: "#0a0a0b"
+  chrome-well: "#0b0d10"
+  chrome-bar: "#121419"
+  chrome-light: "#2b2f37"
+  scrollbar: "#2a2f38"
 typography:
   display:
-    fontFamily: "'Big Shoulders Display', system-ui, sans-serif"
-    fontSize: "clamp(78px, 11vw, 172px)"
-    fontWeight: 900
+    fontFamily: "Geist, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "clamp(39px, 4.875vw, 72px)"
+    fontWeight: 600
     lineHeight: 0.96
-    letterSpacing: "0.005em"
-  headline:
-    fontFamily: "'Big Shoulders Display', system-ui, sans-serif"
-    fontSize: "clamp(46px, 7vw, 100px)"
-    fontWeight: 900
+    letterSpacing: "-0.04em"
+  display-close:
+    fontFamily: "Geist, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "clamp(30px, 4.8vw, 66px)"
+    fontWeight: 600
     lineHeight: 1
-    letterSpacing: "0.005em"
+    letterSpacing: "-0.04em"
+  headline:
+    fontFamily: "Geist, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "clamp(25.5px, 3.45vw, 45px)"
+    fontWeight: 600
+    lineHeight: 1.04
+    letterSpacing: "-0.035em"
+  case-title:
+    fontFamily: "Geist, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "clamp(21px, 2.25vw, 30px)"
+    fontWeight: 600
+    lineHeight: 1.05
+    letterSpacing: "-0.035em"
+  tagline:
+    fontFamily: "Geist, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "clamp(15px, 1.575vw, 21px)"
+    fontWeight: 500
+    letterSpacing: "-0.02em"
+  index-name:
+    fontFamily: "Geist, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "clamp(18px, 1.7vw, 22px)"
+    fontWeight: 600
+    letterSpacing: "-0.02em"
   title:
-    fontFamily: "'Big Shoulders Display', system-ui, sans-serif"
-    fontSize: "clamp(36px, 4.4vw, 60px)"
-    fontWeight: 900
-    lineHeight: 1.02
-    letterSpacing: "0.02em"
-  title-sm:
-    fontFamily: "'Big Shoulders Display', system-ui, sans-serif"
-    fontSize: "clamp(26px, 2.6vw, 34px)"
-    fontWeight: 900
-    lineHeight: 1.1
-    letterSpacing: "0.02em"
+    fontFamily: "Geist, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "clamp(15px, 1.35vw, 18px)"
+    fontWeight: 600
+    lineHeight: 1.2
+    letterSpacing: "-0.02em"
   body:
-    fontFamily: "'Hanken Grotesk', system-ui, sans-serif"
+    fontFamily: "Geist, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "14px"
+    fontWeight: 400
+    lineHeight: 1.6
+    fontFeature: "\"ss01\", \"cv11\""
+  body-sm:
+    fontFamily: "Geist, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "13px"
+    fontWeight: 400
+    lineHeight: 1.6
+  button:
+    fontFamily: "Geist, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "13px"
+    fontWeight: 600
+    lineHeight: 1
+    letterSpacing: "-0.005em"
+  mono-label:
+    fontFamily: "Geist Mono, ui-monospace, SFMono-Regular, Menlo, monospace"
+    fontSize: "13px"
+    fontWeight: 400
+    lineHeight: 1.4
+  mono-tag:
+    fontFamily: "Geist Mono, ui-monospace, SFMono-Regular, Menlo, monospace"
+    fontSize: "13px"
+    fontWeight: 500
+    lineHeight: 1.35
+  hand:
+    fontFamily: "Kalam, cursive"
     fontSize: "17px"
     fontWeight: 400
-    lineHeight: 1.6
-  body-sm:
-    fontFamily: "'Hanken Grotesk', system-ui, sans-serif"
-    fontSize: "15.5px"
-    fontWeight: 400
-    lineHeight: 1.6
-  label:
-    fontFamily: "'Hanken Grotesk', system-ui, sans-serif"
-    fontSize: "12px"
-    fontWeight: 800
-    lineHeight: 1.4
-    letterSpacing: "0.08em"
-  plaque:
-    fontFamily: "'Big Shoulders Display', system-ui, sans-serif"
-    fontSize: "19px"
-    fontWeight: 900
-    lineHeight: 1
-    letterSpacing: "0.04em"
-  calligraphy:
-    fontFamily: "'Noto Nastaliq Urdu', serif"
-    fontSize: "clamp(22px, 2.2vw, 28px)"
-    fontWeight: 600
-    lineHeight: 2.1
+    lineHeight: 1.15
 rounded:
-  image: "5px"
-  frame: "6px"
-  plaque: "7px"
-  role-strip: "8px"
-  panel: "10px"
-  pill: "999px"
+  tag: "3px"
+  chip: "4.5px"
+  sm: "6px"
+  inner: "7.5px"
+  peek: "8px"
+  frame: "9px"
+  r: "12px"
+  xl: "18px"
+  pill: "749.25px"
 spacing:
-  gutter: "clamp(16px, 4vw, 56px)"
-  panel-pad: "clamp(20px, 3vw, 40px)"
-  grid-gap: "clamp(16px, 2vw, 28px)"
-  section-top: "clamp(56px, 7vw, 96px)"
-  head-gap: "clamp(28px, 4vw, 52px)"
-  container: "1240px"
+  gutter: "clamp(13.5px, 3vw, 42px)"
+  tight: "9px"
+  gap: "12px"
+  card-pad: "clamp(16.5px, 1.95vw, 27px)"
+  section: "clamp(60px, 7.5vw, 105px)"
+  wrap: "900px"
+  nav-wrap: "990px"
 components:
-  plaque:
-    backgroundColor: "{colors.gold}"
-    textColor: "{colors.ink}"
-    typography: "{typography.plaque}"
-    rounded: "{rounded.plaque}"
-    padding: ".85em 1.25em .8em"
-  plaque-sm:
-    backgroundColor: "{colors.gold}"
-    textColor: "{colors.ink}"
-    rounded: "{rounded.plaque}"
-    padding: ".75em 1em .7em"
-  panel-dark:
-    backgroundColor: "{colors.red}"
-    textColor: "{colors.cream}"
-    rounded: "{rounded.panel}"
-    padding: "{spacing.panel-pad}"
-  panel-light:
-    backgroundColor: "{colors.saffron}"
-    textColor: "{colors.ink}"
-    rounded: "{rounded.panel}"
-    padding: "{spacing.panel-pad}"
-  panel-cream:
-    backgroundColor: "{colors.cream}"
-    textColor: "{colors.ink}"
-    rounded: "{rounded.panel}"
-    padding: "{spacing.panel-pad}"
-  role-strip:
-    backgroundColor: "{colors.green-deep}"
-    textColor: "{colors.cream}"
-    rounded: "{rounded.role-strip}"
-    padding: "11px 16px"
-  plate:
-    backgroundColor: "{colors.plate-white}"
-    textColor: "{colors.ink}"
-    rounded: "{rounded.plaque}"
-    padding: "9px 16px 8px"
-  tag:
-    textColor: "{colors.cream}"
+  button-primary:
+    backgroundColor: "{colors.acid}"
+    textColor: "{colors.bg}"
+    typography: "{typography.button}"
     rounded: "{rounded.pill}"
-    padding: "6px 12px 5px"
+    padding: "0 15px"
+    height: "34.5px"
+  button-primary-sm:
+    backgroundColor: "{colors.acid}"
+    textColor: "{colors.bg}"
+    typography: "{typography.button}"
+    rounded: "{rounded.pill}"
+    padding: "0 10.5px"
+    height: "27px"
+  button-ghost:
+    backgroundColor: "rgba(255,255,255,.04)"
+    textColor: "{colors.text}"
+    typography: "{typography.button}"
+    rounded: "{rounded.pill}"
+    padding: "0 15px"
+    height: "34.5px"
+  button-primary-on-acid:
+    backgroundColor: "{colors.bg}"
+    textColor: "{colors.acid}"
+    typography: "{typography.button}"
+    rounded: "{rounded.pill}"
+    padding: "0 15px"
+    height: "34.5px"
+  button-ghost-on-acid:
+    backgroundColor: "transparent"
+    textColor: "{colors.bg}"
+    typography: "{typography.button}"
+    rounded: "{rounded.pill}"
+    padding: "0 15px"
+    height: "34.5px"
+  link:
+    textColor: "{colors.text}"
+    typography: "{typography.body-sm}"
+    padding: "0 0 2px"
+  card:
+    backgroundColor: "{colors.surface-2}"
+    textColor: "{colors.text}"
+    rounded: "{rounded.r}"
+    padding: "{spacing.card-pad}"
+  close-panel:
+    backgroundColor: "{colors.acid}"
+    textColor: "{colors.bg}"
+    rounded: "{rounded.xl}"
+    padding: "clamp(36px, 5.25vw, 72px) clamp(16.5px, 3vw, 48px)"
+  browser-frame:
+    backgroundColor: "{colors.chrome-well}"
+    rounded: "{rounded.frame}"
+  browser-bar:
+    backgroundColor: "{colors.chrome-bar}"
+    textColor: "{colors.muted}"
+    typography: "{typography.mono-label}"
+    height: "27px"
+    padding: "0 9px"
   nav-link:
-    textColor: "{colors.cream-2}"
-    rounded: "6px"
-    padding: "8px 12px"
-  nav-link-hover:
-    backgroundColor: "{colors.lacquer-3}"
-    textColor: "{colors.cream}"
-  job:
-    backgroundColor: "{colors.lacquer-3}"
-    textColor: "{colors.cream}"
-    rounded: "{rounded.panel}"
-  job-now:
-    backgroundColor: "{colors.cream}"
-    textColor: "{colors.ink}"
-    rounded: "{rounded.panel}"
+    textColor: "{colors.muted}"
+    typography: "{typography.mono-label}"
+    rounded: "{rounded.sm}"
+    padding: "5.25px 9px"
+  index-row:
+    textColor: "{colors.text}"
+    typography: "{typography.index-name}"
+    padding: "20px 4px"
+  index-peek:
+    rounded: "{rounded.peek}"
+    width: "240px"
+  stack-term:
+    textColor: "{colors.acid}"
+    typography: "{typography.mono-label}"
+    width: "110px"
+  margin-note:
+    textColor: "{colors.acid}"
+    typography: "{typography.hand}"
+    width: "190px"
+  cursor-tag:
+    backgroundColor: "{colors.acid}"
+    textColor: "{colors.bg}"
+    typography: "{typography.mono-tag}"
+    rounded: "{rounded.tag}"
+    padding: "2.25px 5.25px"
+  ship-chip:
+    backgroundColor: "{colors.surface}"
+    textColor: "{colors.text}"
+    typography: "{typography.mono-tag}"
+    rounded: "{rounded.chip}"
+    padding: "3px 7.5px 3px 6px"
   hud:
-    backgroundColor: "{colors.lacquer}"
-    textColor: "{colors.cream}"
-    rounded: "10px"
-    padding: "10px 12px 10px 14px"
-  hud-button:
-    textColor: "{colors.gold}"
-    rounded: "6px"
-    padding: "7px 10px"
+    backgroundColor: "rgba(13,15,18,.86)"
+    textColor: "{colors.muted}"
+    rounded: "{rounded.pill}"
+    padding: "6px 6px 6px 9px"
+  boot-terminal:
+    backgroundColor: "#0b0c0f"
+    textColor: "{colors.muted}"
+    typography: "{typography.mono-label}"
+    rounded: "{rounded.inner}"
+    padding: "12px 15px"
 ---
 
-# Design System: Farhan Ahmed · OpenToWork
+# Design System: Farhan Ahmed · Full-Stack Developer
 
 ## Overview
 
-**Creative North Star: "The Truck-Art Workshop"**
+**Creative North Star: "The Live Build"**
 
-The page is the back of a Pakistani truck being painted in a workshop. A deep lacquer-navy body carries a run of hand-painted enamel panels in signal red, peacock green, saffron, pink, sky and cream. Each panel is framed the way truck painters frame theirs: a cream pinstripe inset from the edge, scalloped trim along the top and bottom, and, on the biggest panels, a second thick inner band, four corner flowers (phool) and a jhalar fringe hanging below. The name is set in condensed sign-painter capitals with stepped colour shadows, and short painted truck phrases appear in Nastaliq calligraphy, always with an English gloss beside them.
+A near-black graphite workspace where five acid-green worker cursors (frame.tsx, copy.md, fill.css, media.png, ship.sh) build the portfolio in front of the visitor. Each section arrives unbuilt. Frame draws its outline bright, Copy types its words behind an acid caret, Fill spreads its surface from the click point, Media develops its images out of a greyscale blur, and Ship stamps a mono "deployed" chip. Then the crew parks off-screen. The page is set in Geist, and Geist Mono carries the developer voice.
 
-Panel size sets the reading order. The tailboard (hero) and the two headline projects are the biggest, most ornamented panels. Mid-tier projects are plain trimmed panels in a three-up grid, and the smallest sit on cream as thumbnail rows. Each panel holds one subject. The only gold anywhere is mirror gold, and it marks things you can press: plaques, the HUD buttons, contact links and the focus ring.
+The register is a premium product page at the Apple / Linear / Vercel bar, pulled toward a developer terminal. The interface is greyscale with one accent: an acid-green family (lime through mint) that marks what acts, what is alive, and the two set-piece glows. In the user's revision the page was also de-templated so it reads as written by a person. Headings are plain first-person statements. About is prose with a stack list. The smaller projects form an editorial index. Kalam handwritten notes sit in the margins. The layout is drawn at 75% scale (every measurement is the full-size value times 0.75, which is why values like 34.5px and 749.25px appear), with a hard readable floor of 13px and 14px body text.
 
-The world is built in front of the visitor. Three named crew cursors (Outline, Letterer, Rang) draw each panel's pinstripe, type its words and spread its paint from a brush point, then a varnish flash finishes it. The finished state is complete and still. Reduced-motion visitors, visitors who skip, and browsers without IntersectionObserver get that still state immediately. Behind everything, a faint three.js layer (canvas at 0.42 opacity) turns slow torus-knot linework in saffron, pink and sky with cream dust, like the workshop air.
+The user rejected the earlier Truck-Art Workshop world, and nothing from it carries forward. The user also retired the earlier monochrome "white is the only light" rule in favour of the single acid accent.
 
 **Key Characteristics:**
-- Lacquer-navy ground; saturated enamel panels; cream pinstripes; ink outlines.
-- Mirror gold appears only on interactive elements, and its full form is the gold plaque.
-- Condensed 900-weight sign capitals with stepped hard colour shadows; Hanken Grotesk for reading; Nastaliq as a glossed accent.
-- Ornament (tape, scallops, bands, phool, jhalar, medallion) belongs to panels and ranks them by importance.
-- Paint lives on a `::before` layer so it can spread from a brush point; the finished state is still.
+- Graphite ground with an acid radial light bleeding in from the top-left and a slow point-and-line globe (grey points, faint acid lines) at 50% opacity. No dot grid.
+- One accent family, acid green. Hue elsewhere exists only inside real project screenshots.
+- Geist 600 display set tight (never tighter than -0.04em). Geist Mono handles nav, tags, dates, URLs, logs and data labels, and Kalam handles the margin notes.
+- 75% scale with a 13px text floor and 14px body.
+- Five acid cursors build every major block live in about 2 s, once. Reduced motion or Skip shows the finished page.
 
 ## Colors
 
-The palette is high-chroma enamel on deep navy lacquer, with cream and ink as the painter's line colours and gold held back for action.
+A graphite-to-bone greyscale carries the page. A single acid-green family carries action, life and light.
 
 ### Primary
-- **Mirror Gold** (gold): the action colour. Fills every plaque (in a 115deg sheen gradient with Gold Highlight and two unnamed stops, `#ffd75e` and `#e8ad0c`). Also used as the HUD button outline and text, the underline colour of quiet and contact links, and the dashed focus ring. It never appears on trim, borders, ornament or text that cannot be pressed.
-- **Gold Highlight** (gold-hi): the bright streak in the plaque sheen and the plaque's inner 2px keyline.
-
-### Secondary
-- **Signal Red** (red): the colour of the tailboard, the closing "Horn OK Please" panel and the start-screen gate. It is also the first step of the stepped shadow on section headings and the permit stamp ink.
-- **Peacock Green** (green): engineer panel, headline project fill, graduation milestone; the trim colour on red panels; the province band on the number plate.
-- **Deep Peacock** (green-deep): the role strip under the name.
-
-### Tertiary
-- **Saffron** (saffron): systems strip and mid-tier panel fill; the default scallop trim; the second step of the hero/closing name shadow; milestone cap; scrollbar thumb and selection.
-- **Truck Pink** (pink): designer panel and mid-tier fill; the trim and jhalar bead colour; Rang's cursor.
-- **Sky** (sky): mid-tier panel fill; trim on red panels; Outline's cursor.
+- **Acid** (`acid`): the accent and its anchor. Used for the cursor arrows and the ring pulse, the typing caret, live dots (`live`), stack-list terms, feature checks, margin notes and their arrows, the timeline rail head, HUD avatar letters, the text-selection fill, the link-hover underline, and the hot centre of the pointer spotlight.
+- **Acid Gradient** (`--acid-grad`: 115deg from #e6ff57 through `acid` at 38% and `acid-2` at 68% to `acid-3`): the fill of every primary pill, the cursor tags, the brand mark and the drenched closing panel. Ink on it is always `bg`.
+- **Acid Lime** (`acid-2`) and **Acid Mint** (`acid-3`): gradient stops only. Mint also tints the outer ring of the hero light bleed (7%).
+- **Acid Wash** (`acid-soft`, 16%): the pressed Sound button in the HUD. A 7% acid wash also fades across index rows on hover.
 
 ### Neutral
-- **Lacquer** (lacquer): page ground, nav and HUD (at 95% opacity), theme colour.
-- **Lacquer 2** (lacquer-2): default paint fill and design-work panels; inactive HUD stage pills.
-- **Lacquer 3** (lacquer-3): job panels on the route; nav-link hover.
-- **Cream** (cream): primary text on dark fills, pinstripes (at 45–60% opacity), light panel fill, tape spacers, Letterer's cursor.
-- **Cream 2** (cream-2): secondary text (ledes, captions, footer), road edge lines, odometer bezel.
-- **Ink** (ink): text on light fills, plaque text, outline strokes on every ornament and the phool, the deepest letter-shadow step.
-- **Plate White** (plate-white): number plate, certificate (permit) panels, milestone face, odometer's last wheel. Hard-coded in the build, not a custom property.
-- **Road** (road): the asphalt of the experience route and the shutter's darkest slat.
+- **Graphite Night** (`bg`): page ground, theme color, and the ink on every acid surface.
+- **Graphite Surface ramp** (`surface`, `surface-2`, `surface-3`): cards fill with a vertical gradient from `surface-2` to `surface` at 70%. `surface` also backs the deployed chip.
+- **Hairline** (`line`, 8% white): resting card outlines, nav underline, and the rules of the domains strip, stack list, index rows, timeline and case notes.
+- **Hairline Strong** (`line-2`, 14% white): ghost-button ring, browser and peek frame rings, HUD and terminal rings, and link underlines.
+- **Bone** (`text`) and **Emitted White** (`glow`): reading text, and light that is emitted (the focus ring, the current timeline node and the outline while Frame draws it).
+- **Ash** (`muted`): secondary copy, ledes, nav links, URLs and the grey second line of the hero name.
+- **Smoke** (`dim`): mono metadata such as dates, facts, data labels and figcaptions.
+- **Chrome** (`chrome-well`, `chrome-bar`, `chrome-light`): the browser-frame image well, its title bar and its three greyscale traffic lights.
 
 ### Named Rules
-**The Mirror Gold Rule.** Gold means "press here". The filled plaque is its full form. Outline, underline and focus-ring gold are allowed only on other interactive controls. Ornament, trim and static text never use gold.
+**The One Acid Rule.** The interface has exactly one hue family, acid lime to mint. It marks what acts (primary pills), what works (the crew, caret and checks), what is live (dots), the margin voice (notes) and two lights (the hero bleed and the flagship under-glow). Everything else stays on the greyscale ramp.
 
-**The Enamel Pairing Rule.** Each panel takes one enamel fill and trims it in a different hue (red with green or sky trim, green with saffron or pink, pink with sky, saffron with green). Dark fills (red, green, lacquer) carry cream text and a cream pinstripe. Light fills (cream, saffron, pink, sky, plate white) switch to ink text and an ink pinstripe at 35–45% opacity.
+**The Drenched Close Rule.** The closing panel is the one surface drenched in the acid gradient. On it the ink inverts. Text is `bg` (body at 78%), the primary pill becomes `bg` with acid text, the ghost becomes a 1.5px ink ring, and links turn ink.
 
-**The Lacquer Ground Rule.** The page ground is always lacquer navy. Enamel colours exist only inside panels, tape and ornament, never as full-bleed section backgrounds.
+**The Screenshot Exception Rule.** Any color outside the acid family appears only inside real project screenshots and design-work photographs, and it arrives through Media's develop step (from a `saturate(0)` blur to full color). The portrait is kept greyscale (`grayscale(1) contrast(1.08)` with a 2.25px scan-line overlay).
 
 ## Typography
 
-**Display Font:** Big Shoulders Display 800/900 (with system-ui, sans-serif)
-**Body Font:** Hanken Grotesk 400–800 (with system-ui, sans-serif)
-**Accent Font:** Noto Nastaliq Urdu 600 (with serif), loaded as a `text=` subset of only the glyphs used
+**Display Font:** Geist (with ui-sans-serif, system-ui)
+**Body Font:** Geist, with stylistic sets `ss01` and `cv11` on
+**Label/Mono Font:** Geist Mono (with ui-monospace, SFMono-Regular, Menlo)
+**Hand Font:** Kalam 400 (with cursive), for margin notes only
 
-**Character:** Big Shoulders is the sign painter: condensed, 900 weight, always uppercase, stacked tight. Hanken Grotesk is the plain workshop voice that does all the reading. Nastaliq is the line painted on the bumper.
+**Character:** Geist is the product voice: tight, confident and quiet. Geist Mono is the machine voice, used by the crew and the terminal. Kalam is the author scribbling in the margin. The split is semantic. A string that would appear in a terminal, URL bar, log or data table is set in mono. A personal aside is set in hand.
 
 ### Hierarchy
-- **Display** (900, clamp(78px, 11vw, 172px), 0.96): the hero name only, one word per line. Shadow steps are ink then saffron (.035em, .065em). The closing "Horn OK Please" uses the same treatment at clamp(64px, 12vw, 176px).
-- **Headline** (900, clamp(46px, 7vw, 100px), 1): section signs, balanced, max 16ch. Shadow steps are red then ink (.045em, .09em).
-- **Title** (900, clamp(36px, 4.4vw, 60px), 1.02): headline project names. Trade panels use clamp(30px, 3vw, 40px), mid projects clamp(28px, 2.7vw, 36px), jobs clamp(26px, 2.6vw, 34px), and small rows, permits and works use 21–22px. Titles have no letter shadow.
-- **Plaque** (900, 19px / 16px small, 1, 0.04em): every gold plaque, plus the number plate (clamp(17px, 1.8vw, 22px), tabular numerals), milestone stones, odometer wheels and the HUD status.
-- **Body** (400, 17px, 1.6): running text. Intro and ledes run 18–20px at 46–52ch. Panel copy runs 15.5px, small-row copy 14px at 1.45.
-- **Label** (800, 12px, 0.08em, uppercase): "truth" definition terms in headline projects. Nav links (700, 14px, 0.04em, uppercase), case-note summaries (800, 13px) and HUD stage pills (800, 11px, 0.05em) are the same family of uppercase Hanken labels.
-- **Calligraphy** (600, clamp(22px, 2.2vw, 28px), line-height 2.1, RTL): Hero sign-off and closing farewell. At 11px it appears only as the crew cursor tags' Urdu names.
+- **Display** (600, clamp(39px, 4.875vw, 72px), 0.96, -0.04em): the hero name on two lines, the second line in `muted`. The close heading and the start-screen title use the same -0.04em at their own sizes.
+- **Headline** (600, clamp(25.5px, 3.45vw, 45px), 1.04, -0.035em, balanced): section titles, written as one plain first-person statement in a single color.
+- **Case Title** (600, clamp(21px, 2.25vw, 30px), 1.05, -0.035em): flagship names. The wide flagship steps up to clamp(25.5px, 3vw, 39px).
+- **Tagline** (500, clamp(15px, 1.575vw, 21px), -0.02em): the one-line role statement under the name.
+- **Index Name** (600, clamp(18px, 1.7vw, 22px), -0.02em): project names in the editorial index.
+- **Title** (600, clamp(15px, 1.35vw, 18px), 1.2, -0.02em): card headings. Timeline roles are 14.25px. Work and cert titles drop to 13px.
+- **Body** (400, 14px, 1.6): the page default. Stack-list values are 14.5px. Ledes and pitch range from 13px to 14.25px in `muted`, capped at 52–58ch.
+- **Body Small** (13px): card copy, feature lists, case notes and captions. This is the floor.
+- **Mono Label** (400/500, 13px, 1.4–1.8): nav links, cursor tags, the HUD log, dates, URLs, the domains strip, the fact line, stack terms, data-list terms, index meta, the boot terminal, and the visitor count (tabular, +0.06em).
+- **Hand** (Kalam 400, 17px, 1.15): margin notes in acid.
 
 ### Named Rules
-**The Sign Face Rule.** Big Shoulders is always 900 and uppercase, and it is used only for names, headings, plaques, plates and numerals. Body copy, ledes and captions are never set in it.
+**The Tight But Not Crushed Rule.** Display tracking stops at -0.04em. Headlines and case titles sit at -0.035em, and titles and index names at -0.02em. Never go tighter.
 
-**The Glossed Calligraphy Rule.** Nastaliq carries short truck phrases and crew names only. Wherever it says something the visitor needs, an English gloss sits beside it in italic Hanken (14px, cream-2).
+**The Machine Voice Rule.** Geist Mono is for strings a machine would print: navigation, file-name cursor tags, `[build] stage › name` log lines, dates, domains, facts, data labels and the terminal. Human sentences stay in Geist.
+
+**The Margin Note Rule.** Kalam is used only for short, lowercase, first-person asides in acid. Each note is rotated -4deg, carries a hand-drawn SVG arrow (1.6 stroke) pointing at what it annotates, and is limited to one per section. Notes are never used for headings, data or navigation. Below 900px a note drops into the flow under its subject at -2deg and loses its arrow.
+
+**The 13px Floor Rule.** The layout is drawn at 75% scale, but text never follows it below 13px. Body is 14px.
 
 ## Layout
 
-There is one centred container (max 1240px, gutter clamp(16px, 4vw, 56px)) over a fixed 62px nav, followed by a 10px chamak-patti tape strip. Sections stack with clamp(56px, 7vw, 96px) above. A section head places the sign and a lede (max 46ch) on one flex row that wraps, aligned to the bottom.
-
-- **Hero tailboard:** occupies 100svh. It is a two-column grid (1.45fr / 0.8fr), with the name, role strip, intro, plaques, plate and sign-off on the left and the medallion on the right.
-- **Projects ranked by size:** two full-width headline panels, alternating the image side (1.15fr / 1fr, then flipped); then a three-up mid tier with plaques pinned to the bottom; then a three-up row of cream thumbnail cards (96px image plus text).
-- **Route:** a 56px asphalt road down the centre with dashed cream lane marks and edge lines. Each stop is a 1fr / 92px / 1fr grid, with jobs alternating left and right of a milestone stone.
-- **Design work:** a 12-column grid with spans of 12 (artboard-to-wall pair), 8, 4 and 6.
-- **Awards:** a five-up shield grid over a four-up certificate grid.
-- Grid gaps are clamp(16px, 2vw, 28px) throughout, with 12–24px in the gallery grids.
-
-**Responsive rules.**
-- At 1000px, awards drop to 3 columns and permits to 2.
-- At 980px, headline projects stack (image first) and the mid tier goes to 2 columns with the last card spanning both. The trades grid goes to 2 columns with the portrait spanning the top as a row, and the ops strip stacks.
-- At 900px, the tailboard stacks with the medallion first at min(56%, 230px), and gallery items span 6 columns. The pair stacks and its arrow rotates 90deg.
-- At 860px, the nav links hide and the CV plaque stays in the nav.
-- At 760px, the road moves to the left edge (28px), every stop becomes 56px / 1fr, and stones shrink to 52px.
-- At 640px, trades and the mid tier go to one column.
-- At 600px, the tailboard padding becomes 46px 36px 72px (room for the corners and fringe), gallery items go full width, the HUD hides its stage pills and stretches across the bottom.
-- At 560px, awards go to 2 columns and permits to 1.
-- At 480px, number-plate text shrinks to 14.5px.
+- **Column:** content sits in a `min(900px, 100%)` wrap with a fluid gutter (clamp(13.5px, 3vw, 42px)). The fixed nav runs to 990px and is 45px tall. Sections are separated by clamp(60px, 7.5vw, 105px) of top padding, and section heads cap at 570px.
+- **Rhythm:** cards sit on a 12px gap. The dense award and cert grids use 9px, as do buttons and pairs internally.
+- **Hero:** full small-viewport height, a 1.35fr / 0.85fr grid of copy and portrait card, closed by the full-width domains strip between two hairlines. A margin note hangs off the portrait's left edge.
+- **About:** a 1.25fr / 1fr split. Prose (heading plus two ledes) sits on the left, and a definition list sits on the right with rows of a 110px mono acid term and a value, divided by hairlines.
+- **Projects:** the wide flagship (browser frame full width at 16:7.95, then a two-column case) and a flip flagship (1fr copy / 1.2fr browser, with the browser ordered second). The rest is an editorial index: hairline-ruled rows on a 1fr / 1.7fr / 0.9fr / auto grid (name, description, mono meta, mono domain).
+- **Design work:** a 12-column grid with a full-width artboard→print pair, an 8 + 4 brochure and standee, then 6 + 6.
+- **Close:** left-aligned copy inside the drenched panel.
+- **Responsive:**
+  - At 1000px, awards drop to three columns and certs to two.
+  - At 980px, flagships stack with the browser first.
+  - At 900px:
+    - The hero stacks with the portrait first, as a square thumbnail capped at 187.5px with no caption.
+    - About goes to one column.
+    - Index rows stack and the peek is hidden.
+    - Margin notes go static.
+    - The wide case goes to one column.
+    - Work tiles go half width.
+    - The pair stacks and its arrow rotates 90°.
+  - At 860px, nav links hide and the Resume pill moves right.
+  - At 700px, timeline rows stack the date above the role.
+  - At 600px, work tiles go full width and the HUD hides its avatars.
+  - At 560px, awards go to two columns and certs to one.
 
 ## Elevation & Depth
 
-Depth comes from paint, not from floating cards. Panels are flat at rest and get their depth from layered painted borders: the scallop trim sits behind the panel, the pinstripe and inner band sit on it, and the jhalar hangs below. Lettering gets depth from stepped hard colour offsets, a native sign-painting device. Soft drop shadows appear only under objects that are physically placed on a panel or the page. The three.js layer is atmosphere only, at 0.42 opacity behind everything.
+Depth comes from tone and light, not shadow. Cards separate from the ground through the graphite gradient and an 8% hairline. On interaction they light up (the acid-hot spotlight border) rather than lift. Real shadows are limited to things that float: browser frames, index peeks, cursors and the HUD. Glows are acid and appear in three places: the primary pill's under-glow, the wide flagship's under-glow, and the hero light bleed. Under the content are two fixed atmosphere layers: an acid radial bleed at the top-left (blurred 10px, 20% acid to 7% mint to transparent) and the three.js globe at 50% opacity (light grey points at 70%, acid lines at 16%).
 
 ### Shadow Vocabulary
-- **Plaque** (`box-shadow: 0 10px 22px -8px rgba(0,0,0,.55), inset 0 0 0 2px rgba(26,18,16,.9), inset 0 0 0 4px #fff1bf`): a gold plaque with an ink and gold keyline. On hover it lifts 2px to `0 16px 28px -10px rgba(0,0,0,.6)`, and it presses down 1px when active.
-- **Placed object** (`0 8px 18px -8px rgba(0,0,0,.6)` plate; `0 10px 18px -8px rgba(0,0,0,.7)` stone; `0 14px 30px -14px rgba(0,0,0,.75)` screenshot frame): things sitting on a panel.
-- **Medallion** (`filter: drop-shadow(0 18px 24px rgba(0,0,0,.55))`): the mirror ring.
-- **HUD** (`0 12px 30px -10px rgba(0,0,0,.7), inset 0 0 0 1.5px rgba(246,238,220,.25)`): floating workshop controls.
-- **Sign shadow** (`text-shadow: .045em .045em 0 #c8102e, .09em .09em 0 #1a1210` for section signs; `.035em .035em 0 ink, .065em .065em 0 saffron` for the name): stepped hard offsets on display lettering only.
+- **Acid pill glow** (`0 10px 30px -12px rgba(198,255,61,.55)`; hover `0 14px 38px -12px rgba(198,255,61,.75)` with a 1px lift): the primary action glows beneath. On the drenched panel it is removed.
+- **Flagship under-glow** (`0 0 0 1px line-2, 0 50px 120px -50px rgba(198,255,61,.45)`): only the wide flagship's browser frame.
+- **Frame drop** (`0 0 0 1px line-2, 0 22.5px 45px -30px rgba(0,0,0,.9)`): browser-chrome frames.
+- **Peek drop** (`0 0 0 1px line-2, 0 24px 50px -20px rgba(0,0,0,.9)`): the index hover screenshot.
+- **Float** (`inset 0 0 0 1px line-2, 0 12px 30px -16px rgba(0,0,0,.8)`): the HUD.
+- **Cursor** (`drop-shadow(0 2px 4.5px rgba(0,0,0,.6))`) and **cursor tag** (`inset 0 0 0 1px rgba(255,255,255,.55), 0 4.5px 12px -6px rgba(0,0,0,.8)`).
 
 ### Named Rules
-**The Paint-Not-Float Rule.** Panels never take drop shadows. Their depth is trim, pinstripe and band. Shadows belong only to objects set onto a panel (plaques, plates, frames, stones, the medallion) and to the HUD.
+**The Light Not Shadow Rule.** Resting cards carry no drop shadow. Hover answers with the pointer spotlight on the border (acid at the centre, fading through 8% white). Only floating things cast shadows, and only action and the flagship cast acid glow.
+
+**The Hairline Rule.** Strokes are 1px white-alpha: inset rings on containers and pills, hairline rules between list rows, and the drawn SVG outline on cards. Never use opaque grey borders.
 
 ## Shapes
 
-- **Corners:** panels have gently rounded corners (10px), and plaques and the plate 7px. Screenshot frames are 6px with 3px inner images, and gallery and award images 5px. Tags are full pills, and the medallion face is a circle. Milestone stones are tombstone-shaped (30px 30px 6px 6px). Crew tags are speech-bubble-cut (5px 12px 12px 12px).
-- **Chamak-patti tape:** a -45deg repeating stripe of 9px bands (red, green, sky, pink, saffron) separated by 3px cream gaps. It runs as a 10px strip under the nav, where a single mirror glint passes once, and as a 6px frame around headline-project screenshots.
-- **Scalloped trim:** rows of 18px × 9px half-circles in the panel's `--trim` colour along the top and bottom edges, inset 14px from the sides. Scallops sit behind the panel and stick out 8px.
-- **Pinstripe:** an SVG rect inset 6px with rx 7, stroked 1.5px in `--pin` (cream at 45–60% or ink at 35–45%). It stays as the finished pinstripe after the Outline cursor draws it.
-- **Nested band:** on `band` panels, a second rect inset 22px, stroked 7px in the trim colour, inside the pinstripe.
-- **Corner phool:** an eight-petal inline-SVG flower (outer petals, four inner petals, core and cream eye, all ink-stroked), clamp(30px, 3vw, 42px), placed 14px into each corner of band panels. Each placement recolours it with `--petal`, `--petal2` and `--core`. Smaller versions sit on the brand and at the medallion's four compass points.
-- **Jhalar fringe:** a cream rail with alternating saffron and pink beads, outlined in ink, on 24px centres, hanging 30px below band panels that close a sequence (the tailboard and the horn panel).
-- **Mirror-inlay medallion:** a procedurally drawn PNG ring (images/w/medallion-ring.png) of enamel segments set with mirror chips. It frames a circular portrait face inset 9.5%, with a navy radial ground and a 3px cream keyline.
-- **Diamond bullets:** feature-list markers are 10px squares rotated 45deg in the trim colour with a 2px cream ring.
+The geometry is softly rounded and product-grade, nested by depth:
+- 18px for the portrait and the close panel
+- 12px for cards
+- 9px for browser frames
+- 8px for the index peek
+- 7.5px for images inside cards and the boot terminal
+- 6px for nav links and the brand mark
+- 4.5px for the deployed chip and the URL field
+- 3px for cursor tags
+
+Actions, status, the HUD and cert tags are full pills, and an inner radius is always smaller than its container. Browser frames carry three 7.5px greyscale circles and a centered mono URL pill with a lock glyph. Two elements break the straight grid on purpose, both slightly rotated: the margin notes (-4deg) and the index peek (-3deg → -2deg).
 
 ## Components
 
-### Gold Plaque (button / primary link)
-Tactile mirror-gold signboards and the only filled gold on the page.
-- **Shape:** 7px corners, inline-flex, 0.6em icon gap, sign face 900 uppercase at 19px (16px for the small size).
-- **Fill:** a 115deg gold sheen gradient (`#ffd75e`, gold, gold-hi, `#e8ad0c`, gold) sized at 260%. On hover the sheen slides across (background-position 0 to 100%, 0.6s).
-- **Keyline:** an inset 2px ink line and an inset 4px gold-hi line, with an ink pinstripe at 55%.
-- **States:** hover lifts 2px with a deeper shadow and active presses down 1px. Focus shows the global 3px dashed gold outline at 4px offset.
-- **Icons:** inline SVG strokes at 1.05em, 2.2 stroke width, round caps (download, external arrow, mail, arrow, music, skip).
-- **Placement:** used for Download CV, See the projects, Visit-site links, Email, and Enter with music.
+### Buttons
+One acid pill per cluster. Everything else recedes.
+- **Shape:** full pill (749.25px), 34.5px tall with 15px side padding. The nav uses a 27px small pill.
+- **Primary:** acid-gradient fill with `bg` ink, Geist 600 13px, and a leading or trailing stroke icon. Used for Download CV, Resume, Email me and Enter with sound.
+- **Hover / Focus:** a 1px lift with a stronger acid glow. Focus is a 2px white outline at a 2.25px offset.
+- **Ghost:** a 4% white fill with a 14% inset ring that brightens to 30% on hover. Used for View projects, Visit domain, Enter quietly and the secondary CV action.
+- **On acid (close panel):** the primary inverts to a `bg` fill with acid text and no glow. The ghost becomes transparent with a 1.5px ring of 55% ink.
+- **Link:** 13px Geist 500 with a 1px `line-2` underline 2px below and a trailing outbound arrow. On hover the underline turns acid and the text white. Phone and email links switch to mono.
+- **Paintable:** buttons fill from the brush like cards (their fill sits on `::before`), but their drawn outline stays transparent.
 
-### Enamel Panel (card / container)
-The basic unit of the world: one panel per subject.
-- **Fill:** `--fill` painted on a `::before` layer, with text in `--on` (cream by default, ink on light fills).
-- **Shape:** 10px corners and clamp(20px, 3vw, 40px) padding.
-- **Frame:** scalloped trim in `--trim` and the pinstripe in `--pin`. Band panels (the tailboard, headline projects and the horn) add the nested band, corner phool and, where they close a sequence, a jhalar.
-- **Ranking:** size and ornament grow with the importance of the subject.
+### Cards / Containers
+- **Corner Style:** 12px (`r`). 18px for the portrait and close.
+- **Background:** the paint-from-brush fill. The surface gradient lives on `::before`, clipped by a circle that grows from the Fill cursor's click point (0 → 150% over 0.7s, expo-out).
+- **Border:** an SVG rect with `pathLength=1` and a non-scaling stroke. Frame draws it at 75% white, then it settles to the hairline over 0.9s (25% ink on the close panel).
+- **Spotlight:** on hover, a 1px border mask shows a 270px radial gradient centered on the pointer (acid at 60%, then 8% white at 40%, then transparent).
+- **Internal Padding:** clamp(16.5px, 1.95vw, 27px). Media cards tighten to 6–10.5px.
 
-### Paintable Surface Model
-Every painted surface is `.paintable`. The element itself has no background. Its fill lives in a `::before` layer (`background: var(--fill)`, `border-radius: inherit`, z-index -1, `isolation: isolate` on the host). That layer is clipped by `circle(R at var(--px) var(--py))`. Unbuilt, R is 0. Painted, R is 160%, transitioning over 0.85s on `--ease`. Rang sets `--px` / `--py` to the brush point when he clicks: 22% × 18% on large panels, or the centre on small ones. The trim fades in and grows from scaleX(.2) at the same time, delayed 0.25s.
+### Browser-Chrome Frame
+Every flagship screenshot is framed: 9px radius, `chrome-well` body, a 27px `chrome-bar` with greyscale traffic lights, a centered mono URL pill showing the live domain, and the frame drop. Images are 16:10, cropped to the top.
 
-### Build Engine State Vocabulary
-- `data-build` marks a block that is built once, with `data-name` giving the HUD label ("Painting the tailboard").
-- `data-outline` marks an element that gets an SVG pinstripe (pathLength 1, dash offset 1 to 0) drawn by Outline.
-- `data-type` marks text that is hidden until the Letterer types it, with a blinking caret (`.typing`).
-- `data-paint` marks a fill that Rang spreads (`.painted`).
-- `data-develop` marks an image that develops like a photo, from grayscale, half contrast, brightness 1.7, an 8px blur and scale 1.03 to clear over 1.1s (`.developed`).
-- `data-show` marks an ornament or meta element that fades up 8px, staggered by `--i` × 45ms (`.showing`).
-- **Stages** (named in the HUD): **Outline**, then **Letter** (+280ms), then **Paint** (+520ms after Letter starts), then **Varnish**, a one-time 0.9s brightness 1.16 / saturate 1.1 flash. The base budgets are 1050 / 1500 / 1050ms. When blocks are queued or a batch is larger than 3, speed runs at ×1.7. A batch holds at most 6 blocks. Blocks the visitor has scrolled past finish instantly. Each block ends `.built`.
-- **Still state:** unbuilt styles apply only under `html.will-build`. That class is set before first paint only when motion is allowed, the visitor has not skipped this session (sessionStorage), and IntersectionObserver exists. Otherwise every block is finished on load. Skip finishes everything at once, and Repaint clears the skip and reloads.
+### Editorial Index
+This is the list for the smaller projects. Each row is a full-width link between hairlines with four parts: the name in Index Name type, a `muted` 14px description, `dim` mono meta (place · type), and the mono domain with an outbound arrow. On hover:
+- An acid wash fades in from the left (7% → transparent at 70%).
+- The row indents from 4px to 14px (0.35s, expo-out).
+- The domain turns acid.
+- A 240px screenshot peek appears 120px from the right edge, rising from scale 0.94 at -3deg to 1 at -2deg.
 
-### Number Plate
-A plate-white plate with a 7px radius and a placed-object shadow. A vertical green province band reading PAK (sign face, 11px, rotated) sits beside sign-face stats with tabular numerals.
+Below 900px, rows stack and the peek is hidden.
 
-### Skill Tags (chips)
-Full pills with a 1.5px currentColor border and no fill. Text is 700 weight, 13.5px, 0.02em, and inherits the panel's ink or cream.
+### Stack List
+This is the About definition list. Rows are divided by hairlines, with 14px vertical padding, a 110px column for a mono acid term written as a first-person verb phrase ("I build with", "I design in"), and a 14.5px `text` value.
+
+### Margin Note
+A Kalam 17px acid aside, at most 190px wide, rotated -4deg and absolutely placed beside its subject, with a 46×34 hand-drawn arrow. Notes rise in with the block's `data-show` stagger and are not interactive. See The Margin Note Rule.
+
+### Closing Panel
+An 18px-radius card painted with the acid gradient. It holds a left-aligned -0.04em display line, body text at 78% ink capped at 46ch, the inverted pill pair, and a row of ink underline links. The Copy caret switches to ink here.
 
 ### Navigation
-A fixed 62px bar in lacquer at 95%, with the brand (a phool and the name in sign face, 20px) on the left and uppercase Hanken links (700, 14px, cream-2) on the right. Links hover to cream on lacquer-3 with 6px corners. A small CV plaque closes the bar. The tape strip runs beneath it, with one glint on load. Below 860px only the brand and the CV plaque remain.
+A fixed 45px bar of 72% graphite with saturate-and-blur glass and an 8% bottom hairline. The brand is a 19.5px acid-gradient tile with mono "FA", plus the name in Geist 600. Links are Geist Mono 13px `muted` with a 5% white hover wash on a 6px radius. Below 860px only the brand and the small acid Resume pill remain.
 
-### Route Milestones
-The 56px asphalt road has cream edge lines and 26px-on / 26px-off lane dashes. Each stop has a 64px tombstone milestone (52px on mobile): a saffron cap over a plate-white face with an inset 2px ink outline, a city code in sign face 17px and a year in tabular numerals. Job panels are lacquer-3 with saffron trim. The current job is cream with red trim and the degree is green with pink trim.
+### The Crew (Cursors)
+Five 15px acid arrow cursors with a `bg` stroke (all five `--c-*` tokens are `acid`). Each carries a mono file-name tag on the acid gradient with `bg` ink and a 55% white ring: frame.tsx, copy.md, fill.css, media.png, ship.sh. The workers are told apart by their tags, not by color. They follow targets with a 0.3 per-frame ease, shrink to 0.8 and emit an acid ring pulse on click, and park off-screen to the right (stacked 30px / 26px apart) when idle.
 
-### Odometer
-The visitor counter in the footer. It shows six 22 × 30px wheels with a dark gradient and cream sign-face numerals. The last wheel is plate-white with ink numerals. All wheels sit in an ink housing with an inset cream-2 bezel.
-
-### Crew Cursors
-Three fixed 22px arrow cursors filled in their colour and stroked in ink: Outline (sky), Letterer (cream) and Rang (pink). Each carries a speech-bubble tag with its English name (800, 12px) and Urdu name. A click shrinks the arrow to 0.78 and throws an 8px colour splat that scales up 5× and fades. Cursors ease toward their target (0.28 per frame), fade out when idle and park bottom-right.
+### The Build Engine
+- **Attributes:**
+  - `data-build` marks a block that is built once, named for the HUD by `data-name`.
+  - `data-outline` gets a drawn SVG outline.
+  - `data-type` is typed with a blinking acid block caret (0.7s steps).
+  - `data-paint` fills from the brush.
+  - `data-develop` images start at opacity 0 with a 10.5px blur, `saturate(0)` and 1.02 scale, and resolve over 1.4s.
+  - `data-show` items rise 7.5px into view, staggered 55ms each.
+- **Stages and timings (base speed):**
+  - Frame: 850ms budget, at most 520ms per outline.
+  - Copy: starts at +200ms, with 1150ms shared by string length.
+  - Fill: starts at +280ms, 700ms, at most 420ms between clicks.
+  - Media: starts at +200ms, 650ms, at most 520ms between images.
+  - Ship: 240ms, then the deployed chip.
+  - A full block lands in about 2s. A batch holds up to six in-view blocks and runs at 1.6x when a backlog builds or more than three blocks are waiting. Blocks scrolled past are finished instantly.
+- **Still state:** with reduced motion, a Skip this session (sessionStorage), or no IntersectionObserver, the `will-build` class is never set before first paint, and every block renders finished. Skip turns into Rebuild.
 
 ### HUD
-The fixed bottom-right workshop panel. It shows the current job in sign face (15px, ellipsised), four stage pills (lacquer-2, with the active pill in cream and ink), and gold-outlined buttons for Skip painting / Repaint and Music. When idle it collapses to just the buttons. On mobile the pills hide and the bar stretches edge to edge.
+A bottom-right floating pill of 86% graphite glass with a `line-2` ring and the float shadow. It holds:
+- Five mono two-letter avatars (fr co fi me sh) with acid letters on `bg` tiles.
+- The mono log line `[build] stage › section`.
+- Two small mono pill buttons, Skip build / Rebuild and Sound. When pressed, Sound shows `acid-soft` with acid text.
 
-### Workshop Shutter (start screen)
-A full-screen rolling shutter of grey slats (`#3a3f4a`, `#2c3038`, `#454b57`, road) around a red gate panel with green trim. The gate holds the gold "Enter with music" plaque and a quiet text button with a gold underline. The shutter rolls up over 1s on `cubic-bezier(.7,0,.2,1)`. With reduced motion it fades instead.
+### Deployed Chip
+Ship's stamp: 4.5px radius, `surface` fill, `line-2` ring and mono 500 13px "deployed" led by an SVG check, at the top-right of the block. It fades up, holds and fades out over 1.9s.
+
+### Start Screen Terminal Boot
+A full-screen graphite dialog with a soft radial lift and a first-person Geist title at -0.04em. It offers the acid "Enter with sound" pill beside a ghost "Enter quietly", plus a mono boot log in a 7.5px `#0b0c0f` terminal with a `line-2` ring that ends in a blinking block cursor. It exits by fading and scaling to 1.04 over 0.8–0.9s. With reduced motion it only fades.
+
+### Section Patterns
+- **Hero:** two-line name, tagline, pitch, primary and ghost pills, then a mono fact line led by a breathing acid live dot. The greyscale scan-lined portrait card carries a margin note.
+- **Domains strip:** mono live domains with 4.5px static acid dots, wrapping between two hairlines.
+- **Timeline:** a 1px rail fading from acid at the head to hairline, with 6.75px nodes (white with a soft ring for the current role). Rows split into a 150px mono date column and the role.
+- **Works / pair, awards / certs:** media cards with 7.5px images and 13px captions. The pair shows artboard → print around a 30px ringed arrow circle, and certs carry a duration pill tag.
 
 ## Do's and Don'ts
 
 ### Do:
-- **Do** keep every fill on the `::before` layer via `--fill` so it can be painted from a brush point, and set `--on`, `--trim` and `--pin` with it.
-- **Do** pair each enamel fill with a trim in a different hue and switch text and pinstripe to ink on light fills (cream, saffron, pink, sky, plate white).
-- **Do** rank by panel size and ornament: bands, phool and jhalar go only on the panels that matter most.
-- **Do** set names, headings, plaques, plates and numerals in Big Shoulders Display 900 uppercase, and everything read at length in Hanken Grotesk.
-- **Do** give every Nastaliq phrase that the visitor needs an English gloss beside it.
-- **Do** make the finished, still state the default whenever motion is reduced, skipped or unsupported. The build is a one-time performance, never a gate on content.
-- **Do** draw icons as inline SVG strokes (1.05em, 2.2 stroke, round caps) in currentColor.
+- **Do** keep every interface color on the greyscale ramp plus the one acid family. Let real screenshots be the only other color.
+- **Do** make the acid-gradient pill the single primary action in any cluster, with ghost pills and underline links beneath it, and invert it to a `bg` pill with acid text on an acid surface.
+- **Do** spend acid where something acts, works, is live or emits light: pills, cursors, caret, live dots, checks, stack terms and notes.
+- **Do** write section headings as one plain first-person statement in a single color.
+- **Do** set any machine-voiced string (URL, date, file name, log line or data label) in Geist Mono at 13px.
+- **Do** keep Kalam to short lowercase acid margin notes, at most one per section, each with a drawn arrow.
+- **Do** put any new card's fill on `::before` (paintable) and give it `data-outline` / `data-paint` / `spot` so the crew can build it and the pointer can light it.
+- **Do** frame flagship screenshots in browser chrome showing their real domain, and list smaller projects as index rows with a peek.
+- **Do** give every new `data-build` block a finished still state, so reduced motion and Skip show the complete page instantly.
+- **Do** design at the 75% scale while holding text at 13px minimum and 14px body.
 
 ### Don't:
-- **Don't** use gold on anything that cannot be pressed: no gold trim, gold ornament, gold headings or gold borders on static panels.
-- **Don't** give panels drop shadows. Their depth is trim, pinstripe and band.
-- **Don't** set body copy, ledes or captions in the sign face, or set the sign face in lowercase or below 800 weight.
-- **Don't** paint enamel colours as full-bleed section grounds. The ground stays lacquer navy.
-- **Don't** replay a block's build, or hide content behind the build when `html.will-build` is absent.
-- **Don't** put fills on the element's own background on a paintable surface. That breaks the brush spread.
+- **Don't** introduce a second accent hue or per-cursor colors. The crew is told apart by its tags.
+- **Don't** drench more than the closing panel in acid, or add acid glows beyond the primary pill, the wide flagship and the hero bleed.
+- **Don't** bring back the two-tone heading formula (a second sentence in `dim`), the bento grid or the dot-grid canvas.
+- **Don't** use Kalam for headings, labels, data or anything longer than a one-line aside.
+- **Don't** track display type tighter than -0.04em.
+- **Don't** set text below 13px, even where the 75% scale would produce it.
+- **Don't** give resting cards drop shadows or opaque grey borders. Use the hairline outline and the spotlight.
+- **Don't** let the crew build a block more than once or take longer than about 2s per section. Idle cursors stay parked off-screen.
+- **Don't** bring back the Truck-Art Workshop palette, ornament or lettering.

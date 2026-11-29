@@ -35,6 +35,7 @@ Design + engineering in one person: a trained graphic designer (Riphah Universit
 ## Brand Commitments
 
 - Name: Farhan Ahmed. Title: Full-Stack Developer. Email farhan.riphah21@gmail.com, phone +92 316 5743324, LinkedIn linkedin.com/in/farhan-ahmed-39732223b, GitHub github.com/codewithfarhanahmed. The user placed no restrictions on showing these.
+- Visual standing preference (user, 2026-11-29): dark and premium, at the craft level of Apple, Linear and Vercel product pages. The user rejected the truck-art direction. The live multi-cursor build stays, with more cursors and a slightly slower pace.
 - AI-agent use is not highlighted (user preference for the CV); Claude Code may appear only as part of a project's tech list.
 
 ## Evidence on Hand
