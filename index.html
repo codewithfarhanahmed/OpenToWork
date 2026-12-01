@@ -4,7 +4,7 @@
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
 <title>Farhan Ahmed · Full-Stack Developer</title>
-<meta name="description" content="Farhan Ahmed, Full-Stack Developer (Next.js, PostgreSQL, Vercel) and trained graphic designer from Islamabad. Live ERP, wholesale and web projects for clients in Pakistan, the USA, the UK and Palestine."/>
+<meta name="description" content="Farhan Ahmed, Full-Stack Developer from Islamabad building ERP systems and AI automation with Next.js, PostgreSQL and Vercel. Live ERP, wholesale and web projects for clients in Pakistan, the USA, the UK and Palestine."/>
 <meta name="theme-color" content="#07080a"/>
 <link rel="icon" href="favicon.svg" type="image/svg+xml"/>
 <meta property="og:title" content="Farhan Ahmed · Full-Stack Developer"/>
@@ -97,6 +97,10 @@ html.will-build [data-build]:not(.built) [data-show]:not(.shown){opacity:0;trans
 [data-show]{transition:opacity .6s var(--ease) calc(var(--i,0)*55ms),transform .8s var(--ease) calc(var(--i,0)*55ms)}
 .caret{display:inline-block;width:.55em;height:1em;margin-left:2px;vertical-align:-.13em;background:var(--acid);animation:blink .7s steps(1) infinite}
 h1 .caret,h2 .caret,h3 .caret{width:.07em;min-width:3px}
+.hl{color:var(--text);background:linear-gradient(transparent 58%,rgba(94,231,255,.26) 58%);border-radius:2px;padding:0 .08em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.tagline .hl{color:var(--acid);white-space:nowrap}
+.now-line{margin-top:14px;font-size:13.5px;color:var(--muted)}.now-line .pr{color:var(--dim)}.now-line .now-w{color:var(--acid);margin-left:.35em}
+.now-line .caret{width:.5em}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 @keyframes blink{50%{opacity:0}}
 .ship-chip{position:absolute;top:9px;right:9px;z-index:5;display:inline-flex;align-items:center;gap:4.5px;padding:3px 7.5px 3px 6px;border-radius:4.5px;background:#0d0f12;box-shadow:inset 0 0 0 1px var(--line-2);color:var(--text);font:500 13px/1.4 var(--mono);pointer-events:none;animation:chip 1.9s var(--ease) forwards}
 @keyframes chip{0%{opacity:0;transform:translateY(-4px) scale(.96)}12%{opacity:1;transform:none}75%{opacity:1}100%{opacity:0;transform:translateY(-4px)}}
@@ -448,8 +452,9 @@ footer{max-width:900px;margin:0 auto;padding:30px var(--gutter) 82.5px;display:f
     <div class="hero-grid" data-build data-name="the intro">
       <div>
         <h1 class="name"><span data-type>Farhan</span><span class="b" data-type>Ahmed</span></h1>
-        <p class="tagline" data-type>Full-stack developer, trained designer, Islamabad.</p>
-        <p class="pitch" data-type>I design and build the web systems small businesses actually run on: stock, orders, dealers, menus. Eight of them are live right now, for clients in Pakistan, the USA, the UK and Palestine.</p>
+        <p class="tagline" data-type>Full-stack developer for <span class="hl">ERP systems</span> and <span class="hl">AI automation</span>. Islamabad.</p>
+        <p class="pitch" data-type>I build the <span class="hl">ERPs</span> small businesses actually run on (stock, orders, dealers, ledgers) and the <span class="hl">AI automation</span> that takes repetitive work off their staff. Eight of my systems are live right now, for clients in Pakistan, the USA, the UK and Palestine.</p>
+        <p class="now-line mono" data-show><span class="pr">~/farhan $</span> build <span class="now-w" aria-hidden="true">ERP systems</span><span class="caret" aria-hidden="true"></span><span class="sr">ERP systems, AI automation, POS and inventory, dealer portals</span></p>
         <div class="cta">
           <a class="btn primary paintable" href="resume/Farhan-Ahmed-CV.pdf" download data-outline data-paint><svg class="icon"><use href="#i-down"/></svg><span data-type>Download CV</span></a>
           <a class="btn ghost paintable" href="#projects" data-outline data-paint><span data-type>View projects</span><svg class="icon"><use href="#i-arrow"/></svg></a>
@@ -474,8 +479,9 @@ footer{max-width:900px;margin:0 auto;padding:30px var(--gutter) 82.5px;display:f
     </div>
     <dl class="stack" data-build data-name="the stack list">
       <div data-show><dt class="mono">I build with</dt><dd>Next.js, React, TypeScript, PostgreSQL, Neon, Vercel, Three.js, Python</dd></div>
+      <div data-show><dt class="mono">I specialise in</dt><dd><span class="hl">ERP systems</span> (inventory, orders, ledgers, dealer pricing) and <span class="hl">AI automation</span> (Claude API, agents, Python)</dd></div>
       <div data-show><dt class="mono">I design in</dt><dd>Photoshop, Illustrator, Inkscape, plus the browser itself</dd></div>
-      <div data-show><dt class="mono">I also know</dt><dd>SAP Business One, ERP and POS systems, small-office networks, computer vision</dd></div>
+      <div data-show><dt class="mono">I also know</dt><dd>SAP Business One, POS systems, small-office networks, computer vision</dd></div>
       <div data-show><dt class="mono">Studied</dt><dd>BS Computer Science, Riphah, 2025 (CGPA 3.3). MS Computer Science, in progress.</dd></div>
     </dl>
   </div>
@@ -516,10 +522,10 @@ footer{max-width:900px;margin:0 auto;padding:30px var(--gutter) 82.5px;display:f
 
     <ul class="index" aria-label="Live projects">
       <li data-build data-name="JSM SHIELD X"><a class="row" href="https://jsmshieldx.com" target="_blank" rel="noopener">
-        <span class="nm" data-type>JSM SHIELD X</span><span class="ds" data-type>Wholesale and dealer platform for a mobile-protection distributor: dealer price levels, phone-model search and Excel bulk orders.</span><span class="wh mono" data-show>Pakistan · Next.js · PostgreSQL</span><span class="dm mono" data-show>jsmshieldx.com<svg class="icon"><use href="#i-out"/></svg></span>
+        <span class="nm" data-type>JSM SHIELD X</span><span class="ds" data-type><span class="hl">Wholesale ERP</span> and dealer platform for a mobile-protection distributor: dealer price levels, phone-model search and Excel bulk orders.</span><span class="wh mono" data-show>Pakistan · Next.js · PostgreSQL</span><span class="dm mono" data-show>jsmshieldx.com<svg class="icon"><use href="#i-out"/></svg></span>
         <img class="peek" src="images/w/p-jsm.jpg" alt="" width="1100" height="688" loading="lazy"></a></li>
       <li data-build data-name="Chaudhary &amp; Sons ERP"><a class="row" href="https://caseggstraders.com" target="_blank" rel="noopener">
-        <span class="nm" data-type>Chaudhary &amp; Sons Eggs Traders</span><span class="ds" data-type>ERP for an Islamabad egg wholesaler, with the business rules inside PostgreSQL and a full Urdu interface.</span><span class="wh mono" data-show>Pakistan · Next.js · PostgreSQL</span><span class="dm mono" data-show>caseggstraders.com<svg class="icon"><use href="#i-out"/></svg></span>
+        <span class="nm" data-type>Chaudhary &amp; Sons Eggs Traders</span><span class="ds" data-type><span class="hl">ERP</span> for an Islamabad egg wholesaler, with the business rules inside PostgreSQL and a full Urdu interface.</span><span class="wh mono" data-show>Pakistan · Next.js · PostgreSQL</span><span class="dm mono" data-show>caseggstraders.com<svg class="icon"><use href="#i-out"/></svg></span>
         <img class="peek" src="images/w/p-eggs.jpg" alt="" width="1100" height="688" loading="lazy"></a></li>
       <li data-build data-name="Fast Packages"><a class="row" href="https://fastpackages.com.pk" target="_blank" rel="noopener">
         <span class="nm" data-type>Fast Packages</span><span class="ds" data-type>A 3D tape roll that unrolls and breaks into its layers as you scroll, plus a print preview that sends a WhatsApp quote.</span><span class="wh mono" data-show>Pakistan · Next.js · Three.js</span><span class="dm mono" data-show>fastpackages.com.pk<svg class="icon"><use href="#i-out"/></svg></span>
@@ -549,12 +555,12 @@ footer{max-width:900px;margin:0 auto;padding:30px var(--gutter) 82.5px;display:f
     <div class="wrap scene-grid flip">
       <div class="scene-copy">
         <h2 class="title" id="code-h">Code I write</h2>
-        <p class="lede">Simplified examples of patterns from my client projects. Scroll to turn the prism.</p>
+        <p class="lede"><span class="hl">ERP</span> logic and <span class="hl">AI automation</span>, simplified from patterns in my client projects. Scroll to turn the prism.</p>
         <ol class="snip-key">
           <li data-snip="0"><b class="mono">rls.sql</b><span>Each user only ever sees their own rows, enforced by the database itself.</span></li>
           <li data-snip="1"><b class="mono">actions.ts</b><span>A Next.js server action: validate, check the role, write, revalidate.</span></li>
           <li data-snip="2"><b class="mono">pricing.sql</b><span>Dealer price levels resolved in one SQL function, not scattered in the UI.</span></li>
-          <li data-snip="3"><b class="mono">scene.ts</b><span>A Three.js scene driven by scroll, like the Fast Packages tape roll.</span></li>
+          <li data-snip="3"><b class="mono">automate.ts</b><span>AI automation: a WhatsApp order read by Claude and booked straight into the ERP.</span></li>
         </ol>
       </div>
       <div class="stage" aria-hidden="true">
@@ -581,13 +587,16 @@ footer{max-width:900px;margin:0 auto;padding:30px var(--gutter) 82.5px;display:f
   <span class="k">from</span> items i, dealers d
   <span class="k">where</span> i.id = p_item <span class="k">and</span> d.id = p_dealer;
 $$;</code></pre></figure>
-          <figure class="codewin" data-snip="3"><figcaption class="mono">scene.ts</figcaption><pre><code><span class="k">const</span> roll = <span class="k">new</span> <span class="f">Mesh</span>(tapeGeometry, tapeMaterial);
-<span class="f">addEventListener</span>(<span class="s">'scroll'</span>, () =&gt; {
-  <span class="k">const</span> p = scrollY / (docHeight - innerHeight);
-  roll.rotation.x = p * Math.PI * <span class="n">4</span>;
-  tape.<span class="f">unroll</span>(p);
+          <figure class="codewin" data-snip="3"><figcaption class="mono">automate.ts</figcaption><pre><code><span class="s">// WhatsApp order in, ERP order out</span>
+<span class="k">const</span> msg = <span class="k">await</span> whatsapp.<span class="f">next</span>();
+<span class="k">const</span> res = <span class="k">await</span> claude.messages.<span class="f">create</span>({
+  model: <span class="s">&#39;claude-sonnet-5-5&#39;</span>,
+  tools: [createOrderTool],
+  messages: [{ role: <span class="s">&#39;user&#39;</span>, content: msg.text }],
 });
-renderer.<span class="f">setAnimationLoop</span>(() =&gt; renderer.<span class="f">render</span>(scene, camera));</code></pre></figure>
+<span class="k">const</span> order = <span class="f">readToolCall</span>(res);
+<span class="k">const</span> id = <span class="k">await</span> <span class="f">createOrder</span>(order);
+<span class="k">await</span> whatsapp.<span class="f">reply</span>(msg.from, <span class="s">`Booked #${id}`</span>);</code></pre></figure>
         </div>
       </div>
     </div>
@@ -604,7 +613,7 @@ renderer.<span class="f">setAnimationLoop</span>(() =&gt; renderer.<span class="
       <li class="now"><span class="note" style="right:0;top:-30px" data-show><span>current gig</span><svg viewBox="0 0 46 34" style="transform:scaleX(-1) rotate(10deg)"><path d="M2 8c14-6 28 0 38 18"/><path d="M33 22l7 5 1-9"/></svg></span><article class="job" data-build data-name="SalwaDev">
         <div class="when" data-show>Feb 2026 — Now<br>Full-time</div>
         <div><h3 data-type>Web Developer</h3><div class="org" data-type>SalwaDev Technologies · Islamabad</div>
-        <p data-type>Build and deploy full-stack client systems with Next.js, PostgreSQL and Vercel: ERPs, wholesale platforms, stores and company websites, from brief to going live.</p></div>
+        <p data-type>Build and deploy full-stack client systems with Next.js, PostgreSQL and Vercel: <span class="hl">ERPs</span>, <span class="hl">AI automation</span>, wholesale platforms, stores and company websites, from brief to going live.</p></div>
       </article></li>
       <li><article class="job" data-build data-name="EcoPack">
         <div class="when" data-show>Jun — Oct 2025<br>Internship</div>
@@ -624,7 +633,7 @@ renderer.<span class="f">setAnimationLoop</span>(() =&gt; renderer.<span class="
       <li><article class="job" data-build data-name="Alpha Network">
         <div class="when" data-show>Jan 2023 — Dec 2024<br>Full-time</div>
         <div><h3 data-type>AI Engineer</h3><div class="org" data-type>Alpha Network (SMC) Pvt Ltd · Islamabad</div>
-        <p data-type>Trained and fine-tuned Computer Vision models, and built dynamic pricing and automated bargaining models.</p></div>
+        <p data-type>Trained and fine-tuned Computer Vision models, and built dynamic pricing and <span class="hl">automated bargaining</span> models.</p></div>
       </article></li>
     </ol>
   </div>
@@ -770,8 +779,13 @@ blocks.forEach(function(b){
     var r=document.createElementNS(NS,'rect');r.setAttribute('width','100%');r.setAttribute('height','100%');
     r.setAttribute('rx',getComputedStyle(el).borderTopLeftRadius.replace('px','')||'16');r.setAttribute('pathLength','1');
     s.appendChild(r);el.appendChild(s);el._ol=r;});
-  own(b,'[data-type]').forEach(function(el){el._full=el.textContent;});
+  own(b,'[data-type]').forEach(function(el){el._full=el.textContent;if(el.querySelector('.hl')){el._html=el.innerHTML;el._segs=[].map.call(el.childNodes,function(n){return{t:n.textContent,c:n.nodeType===1?n.className:''}});}});
 });
+function esc(t){return t.replace(/&/g,'&amp;').replace(/</g,'&lt;');}
+function partial(el,n){var o='',left=n;for(var i=0;i<el._segs.length&&left>0;i++){var g=el._segs[i],t=g.t.slice(0,left);left-=t.length;o+=g.c?'<span class="'+g.c+'">'+esc(t)+'</span>':esc(t);}return o;}
+function typeNode(el){return el._segs?document.createElement('span'):document.createTextNode('');}
+function typeAt(el,node,n){if(el._segs)node.innerHTML=partial(el,n);else node.data=el._full.slice(0,n);}
+function typeEnd(el){if(el._html)el.innerHTML=el._html;else el.textContent=el._full;}
 function perim(el,p){var r=el.getBoundingClientRect(),x=r.left,y=r.top,w=r.width,h=r.height,L=2*(w+h),d=p*L;
   if(d<w)return[x+d,y];d-=w;if(d<h)return[x+w,y+d];d-=h;if(d<w)return[x+w-d,y+h];d-=w;return[x,y+h-d];}
 function center(el,fx,fy){return function(){var r=el.getBoundingClientRect();return[r.left+r.width*fx,r.top+r.height*fy];};}
@@ -789,10 +803,10 @@ function job(role,items,budget,delay,kind){
           done:function(){el._ol.style.strokeDashoffset='0';done();}});
       }else if(kind==='type'){
         var full=el._full,node,caret;
-        add({delay:at,dur:Math.max(220,per),start:function(){wake(c);el.textContent='';node=document.createTextNode('');caret=document.createElement('span');caret.className='caret';el.appendChild(node);el.appendChild(caret);el.classList.add('typing');
+        add({delay:at,dur:Math.max(220,per),start:function(){wake(c);el.textContent='';node=typeNode(el);caret=document.createElement('span');caret.className='caret';el.appendChild(node);el.appendChild(caret);el.classList.add('typing');
             c.get=function(){var r=caret.getBoundingClientRect();return[r.right+3,r.bottom-2];};},
-          step:function(p){node.data=full.slice(0,Math.round(p*full.length));},
-          done:function(){el.textContent=full;done();}});
+          step:function(p){typeAt(el,node,Math.round(p*full.length));},
+          done:function(){typeEnd(el);done();}});
       }else{ /* click jobs: paint, develop, reveal */
         var fx=kind==='paint'&&el.offsetWidth>300?.2:.5,fy=kind==='paint'&&el.offsetHeight>160?.2:.45;
         add({delay:at,dur:Math.max(200,per),start:function(){wake(c);c.get=center(el,fx,fy);},
@@ -812,10 +826,10 @@ function typeJob(role,items,budget,delay){
   var w=items.map(function(el){return Math.sqrt(el._full.length)+2}),sum=w.reduce(function(a,b){return a+b},0),c=crew[role],at=delay;
   return new Promise(function(res){var left=items.length;
     items.forEach(function(el,i){var full=el._full,dur=Math.max(240,budget*w[i]/sum),node,caret;
-      add({delay:at,dur:dur,start:function(){wake(c);el.textContent='';node=document.createTextNode('');caret=document.createElement('span');caret.className='caret';el.appendChild(node);el.appendChild(caret);el.classList.add('typing');
+      add({delay:at,dur:dur,start:function(){wake(c);el.textContent='';node=typeNode(el);caret=document.createElement('span');caret.className='caret';el.appendChild(node);el.appendChild(caret);el.classList.add('typing');
           c.get=function(){var r=caret.getBoundingClientRect();return[r.right+3,r.bottom-2];};},
-        step:function(p){node.data=full.slice(0,Math.round(p*full.length));},
-        done:function(){el.textContent=full;if(--left===0){rest(c);res();}}});
+        step:function(p){typeAt(el,node,Math.round(p*full.length));},
+        done:function(){typeEnd(el);if(--left===0){rest(c);res();}}});
       at+=dur;});});
 }
 function review(batch){
@@ -843,7 +857,7 @@ function hudIdle(){hud.classList.add('idle');hudWhat.textContent=building?('[bui
 /* ─── Finish instantly (skip, scrolled past, or reduced motion) ─── */
 function finish(b){
   own(b,'[data-outline]').forEach(function(el){el._ol&&(el._ol.style.strokeDashoffset='0')});
-  own(b,'[data-type]').forEach(function(el){el.textContent=el._full;el.classList.add('typing')});
+  own(b,'[data-type]').forEach(function(el){typeEnd(el);el.classList.add('typing')});
   own(b,'[data-paint]').forEach(function(el){el.classList.add('painted')});
   own(b,'[data-show]').forEach(function(el){el.classList.add('shown')});
   each(b.querySelectorAll('[data-develop]'),function(img){img.classList.add('developed')});
@@ -986,6 +1000,21 @@ function initGlobe(){
   var map={};links.forEach(function(a){map[a.getAttribute('href').slice(1)]=a;});
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.remove('active')});var a=map[e.target.id];if(a)a.classList.add('active');}});},{rootMargin:'-45% 0px -50% 0px'});
   Object.keys(map).forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});
+})();
+</script>
+<script>
+/* hero: loops through what I build */
+(function(){
+  var w=document.querySelector('.now-w');if(!w)return;
+  var words=['ERP systems','AI automation','POS & inventory','dealer portals','WhatsApp bots'];
+  if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches){w.textContent='ERP systems · AI automation';return;}
+  var i=0,n=words[0].length,dir=-1,hold=1600;
+  function tick(){var d;
+    if(hold>0){d=hold;hold=0;}
+    else if(dir<0){n--;d=32;if(n<=0){dir=1;i=(i+1)%words.length;n=0;d=260;}}
+    else{n++;d=70;if(n>=words[i].length){dir=-1;hold=1700;}}
+    w.textContent=words[i].slice(0,Math.max(0,n));setTimeout(tick,d);}
+  setTimeout(tick,2500);
 })();
 </script>
 <script>
