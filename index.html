@@ -363,21 +363,13 @@ footer{max-width:900px;margin:0 auto;padding:30px var(--gutter) 82.5px;display:f
 .scene-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,64px);align-items:center;width:min(1200px,100%)}
 .scene-grid.flip .stage{order:-1}
 .scene-copy .title{margin-bottom:18px}
-.layer-key,.snip-key{list-style:none;display:grid;gap:6px;margin-top:10px}
-.layer-key li,.snip-key li{display:grid;grid-template-columns:86px 1fr;gap:12px;padding:12px 14px;border-radius:12px;color:var(--dim);transition:background .4s,color .4s,box-shadow .4s}
-.layer-key b,.snip-key b{color:var(--dim);font-weight:500;font-size:13px;transition:color .4s}
-.layer-key li span,.snip-key li span{font-size:14px}
-.layer-key li.on,.snip-key li.on{background:rgba(94,231,255,.06);color:var(--text);box-shadow:inset 0 0 0 1px rgba(94,231,255,.25)}
-.layer-key li.on b,.snip-key li.on b{color:var(--acid)}
+.snip-key{list-style:none;display:grid;gap:6px;margin-top:10px}
+.snip-key li{display:grid;grid-template-columns:86px 1fr;gap:12px;padding:12px 14px;border-radius:12px;color:var(--dim);transition:background .4s,color .4s,box-shadow .4s}
+.snip-key b{color:var(--dim);font-weight:500;font-size:13px;transition:color .4s}
+.snip-key li span{font-size:14px}
+.snip-key li.on{background:rgba(94,231,255,.06);color:var(--text);box-shadow:inset 0 0 0 1px rgba(94,231,255,.25)}
+.snip-key li.on b{color:var(--acid)}
 .stage{position:relative;height:min(70vh,560px);perspective:1400px;display:grid;place-items:center}
-.stack3d{position:relative;width:min(420px,80%);aspect-ratio:1.45;transform-style:preserve-3d;transform:rotateX(58deg) rotateZ(-38deg)}
-.plate{position:absolute;inset:0;border-radius:18px;padding:16px 18px;display:flex;flex-direction:column;justify-content:space-between;
-  background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.015));box-shadow:inset 0 0 0 1px rgba(255,255,255,.14),0 30px 60px -30px rgba(0,0,0,.9);
-  backdrop-filter:blur(2px);transition:box-shadow .4s,background .4s}
-.plate i{font-style:normal;font-size:13px;color:var(--muted)}
-.plate code{font:400 12.5px/1.5 var(--mono);color:var(--dim)}
-.plate.on{background:linear-gradient(160deg,rgba(94,231,255,.18),rgba(94,231,255,.03));box-shadow:inset 0 0 0 1px rgba(94,231,255,.55),0 0 60px -10px rgba(94,231,255,.35)}
-.plate.on i,.plate.on code{color:var(--text)}
 .prism{position:relative;width:min(440px,84%);height:300px;transform-style:preserve-3d}
 .codewin{position:absolute;inset:0;margin:0;border-radius:14px;overflow:hidden;background:#0b0e10;box-shadow:inset 0 0 0 1px var(--line-2),0 30px 70px -30px rgba(0,0,0,.95);backface-visibility:hidden}
 .codewin figcaption{display:flex;align-items:center;gap:8px;height:32px;padding:0 12px;border-bottom:1px solid var(--line);font-size:12.5px;color:var(--muted);background:#0f1316}
@@ -386,9 +378,9 @@ footer{max-width:900px;margin:0 auto;padding:30px var(--gutter) 82.5px;display:f
 .codewin .k{color:var(--acid)}.codewin .f{color:#e8f6fa}.codewin .s{color:#8fa3ab}.codewin .n{color:var(--acid-2)}
 .codewin.on{box-shadow:inset 0 0 0 1px rgba(94,231,255,.5),0 30px 80px -30px rgba(94,231,255,.35)}
 @media(max-width:900px){.scene{height:230vh}.scene-grid,.scene-grid.flip{grid-template-columns:1fr;gap:10px}.scene-grid.flip .stage{order:0}
-  .stage{height:42vh}.layer-key li,.snip-key li{grid-template-columns:70px 1fr;padding:8px 10px}.layer-key li span,.snip-key li span{font-size:13px}
+  .stage{height:42vh}.snip-key li{grid-template-columns:70px 1fr;padding:8px 10px}.snip-key li span{font-size:13px}
   .prism{height:250px}.codewin pre{font-size:12px;padding:12px}
-  .layer-key li:not(.on) span,.snip-key li:not(.on) span{display:none}.layer-key,.snip-key{grid-template-columns:repeat(2,minmax(0,1fr))}.layer-key li.on,.snip-key li.on{grid-column:1/-1}.scene-copy .lede{display:none}.scene-copy .title{margin-bottom:8px}}
+  .snip-key li:not(.on) span{display:none}.snip-key{grid-template-columns:repeat(2,minmax(0,1fr))}.snip-key li.on{grid-column:1/-1}.scene-copy .lede{display:none}.scene-copy .title{margin-bottom:8px}}
 @media(prefers-reduced-motion:reduce){.scene{height:auto}.scene-pin{position:relative;height:auto;padding:80px 0}}
 </style>
 </head>
@@ -484,31 +476,6 @@ footer{max-width:900px;margin:0 auto;padding:30px var(--gutter) 82.5px;display:f
       <div data-show><dt class="mono">I also know</dt><dd>SAP Business One, POS systems, small-office networks, computer vision</dd></div>
       <div data-show><dt class="mono">Studied</dt><dd>BS Computer Science, Riphah, 2025 (CGPA 3.3). MS Computer Science, in progress.</dd></div>
     </dl>
-  </div>
-</section>
-
-<!-- HOW I BUILD: 3D exploded stack -->
-<section class="scene" id="stack" aria-labelledby="stack-h">
-  <div class="scene-pin">
-    <div class="wrap scene-grid">
-      <div class="scene-copy">
-        <h2 class="title" id="stack-h">How a system I build fits together</h2>
-        <ol class="layer-key">
-          <li data-layer="3"><b class="mono">ui/</b><span>Next.js and React in TypeScript. Server-rendered pages, forms that validate on both sides, English and Urdu.</span></li>
-          <li data-layer="2"><b class="mono">api/</b><span>Server actions and route handlers. Every request checks who you are and what your role allows.</span></li>
-          <li data-layer="1"><b class="mono">db/</b><span>PostgreSQL holds the rules: SQL functions for stock and pricing, row-level security per user.</span></li>
-          <li data-layer="0"><b class="mono">ship/</b><span>Vercel and Neon, on the client's own domain, with backups and a handover guide.</span></li>
-        </ol>
-      </div>
-      <div class="stage" aria-hidden="true">
-        <div class="stack3d">
-          <div class="plate" data-layer="0"><i class="mono">ship/</i><code>vercel deploy --prod · neon branch main · backup nightly</code></div>
-          <div class="plate" data-layer="1"><i class="mono">db/</i><code>create policy own_rows on orders using (owner_id = auth.uid());</code></div>
-          <div class="plate" data-layer="2"><i class="mono">api/</i><code>export async function placeOrder(form) { await requireRole('sales') … }</code></div>
-          <div class="plate" data-layer="3"><i class="mono">ui/</i><code>&lt;OrderForm dealer={dealer} onSubmit={placeOrder} /&gt;</code></div>
-        </div>
-      </div>
-    </div>
   </div>
 </section>
 
@@ -1031,18 +998,13 @@ function initGlobe(){
 /* 3D scroll scenes: progress through each pinned section drives the transforms */
 (function(){
   var still=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var st=document.getElementById('stack'),cd=document.getElementById('code');
-  var plates=[].slice.call(st.querySelectorAll('.plate')),lkeys=[].slice.call(st.querySelectorAll('.layer-key li'));
+  var cd=document.getElementById('code');
   var prism=cd.querySelector('.prism'),wins=[].slice.call(cd.querySelectorAll('.codewin')),skeys=[].slice.call(cd.querySelectorAll('.snip-key li'));
   var R=0;function layout(){R=Math.round(prism.offsetWidth/2/Math.tan(Math.PI/4))+30;wins.forEach(function(w,i){w.style.transform='rotateY('+(i*90)+'deg) translateZ('+R+'px)';});}
   layout();addEventListener('resize',layout);
   function prog(sec){var r=sec.getBoundingClientRect(),span=sec.offsetHeight-innerHeight;return span>0?Math.min(1,Math.max(0,-r.top/span)):0;}
   var ticking=false;
   function draw(){ticking=false;
-    var p=still?0.66:prog(st),e=p<.5?2*p*p:1-Math.pow(-2*p+2,2)/2,gap=16+e*78,active=Math.min(3,Math.floor(p*4.2));
-    plates.forEach(function(pl){var i=+pl.dataset.layer;pl.style.transform='translateZ('+((i-1.5)*gap)+'px)';pl.classList.toggle('on',i===3-active);});
-    lkeys.forEach(function(li){li.classList.toggle('on',+li.dataset.layer===3-active);});
-    st.querySelector('.stack3d').style.transform='rotateX('+(58-e*8)+'deg) rotateZ('+(-38+e*10)+'deg)';
     var q=still?0:prog(cd),t=q*3.0001,b=Math.min(3,Math.floor(t)),f=t-b,sm=f<.4?0:f>.75?1:((f-.4)/.35)*((f-.4)/.35)*(3-2*((f-.4)/.35)),pos=Math.min(3,b+sm),k=Math.min(3,Math.round(pos));
     prism.style.transform='translateZ('+(-R)+'px) rotateY('+(-pos*90)+'deg)';
     wins.forEach(function(w,i){w.classList.toggle('on',i===k);});skeys.forEach(function(li){li.classList.toggle('on',+li.dataset.snip===k);});
