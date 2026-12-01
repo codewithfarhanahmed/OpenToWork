@@ -415,12 +415,12 @@ footer{max-width:900px;margin:0 auto;padding:30px var(--gutter) 82.5px;display:f
 <div id="start" role="dialog" aria-modal="true" aria-labelledby="start-title">
   <div class="box">
     <h1 id="start-title">Hi, I'm Farhan. Press enter and watch my crew build this page.</h1>
-    <p>Twelve worker cursors, one per job, design, type and deploy each section while the page scrolls itself.</p>
+    <p>Twenty-four worker cursors, in teams per job, design, type and deploy each section while the page scrolls itself.</p>
     <div class="cta">
       <button class="btn primary paintable" id="s-btn" type="button">Enter portfolio<svg class="icon"><use href="#i-arrow"/></svg></button>
     </div>
-    <pre class="boot" aria-label="Build log: twelve worker cursors ready"><span class="p">$</span> npm run build -- --live
-<span class="o">›</span> 12 workers ready, one per job
+    <pre class="boot" aria-label="Build log: twenty-four worker cursors ready"><span class="p">$</span> npm run build -- --live
+<span class="o">›</span> 24 workers ready, in teams per job
 <span class="o">›</span> waiting for you<span class="blk"></span></pre>
   </div>
 </div>
@@ -705,7 +705,7 @@ $$;</code></pre></figure>
 
 
 <div class="hud idle" role="region" aria-label="Live build controls">
-  <span class="avatars" aria-hidden="true"><i>12</i></span>
+  <span class="avatars" aria-hidden="true"><i>24</i></span>
   <span class="hud-status" id="hud-what">Crew ready</span>
   <button type="button" id="hud-auto" aria-pressed="true"><svg class="icon"><use href="#i-arrow"/></svg><span>Auto-scroll on</span></button>
   <button type="button" id="hud-skip"><svg class="icon"><use href="#i-skip"/></svg><span>Skip build</span></button>
@@ -737,6 +737,9 @@ document.addEventListener('pointermove',function(e){var c=e.target.closest&&e.ta
 /* ─── The crew: one specialist cursor per job ─── */
 var ROLES=[['frame','frame.tsx'],['button','button.tsx'],['heading','heading.md'],['copy','copy.md'],['label','label.md'],['fill','fill.css'],
   ['btnfill','button.css'],['media','media.png'],['layout','layout.ts'],['review','review.test'],['ship','ship.sh'],['scroll','scroll.js']];
+/* busy jobs get a team: members split the items and work in parallel */
+var TEAM={frame:2,button:2,heading:2,copy:3,label:2,fill:2,btnfill:2,media:3,layout:3};
+ROLES=ROLES.reduce(function(a,r){var n=TEAM[r[0]]||1;for(var k=0;k<n;k++)a.push([k?r[0]+(k+1):r[0],k?r[1].replace(/(\.[a-z]+)$/,'-'+(k+1)+'$1'):r[1]]);return a;},[]);
 var crew={},order=[];
 ROLES.forEach(function(r,i){
   var el=document.createElement('div');el.className='crew';el.setAttribute('aria-hidden','true');
@@ -820,6 +823,13 @@ function job(role,items,budget,delay,kind){
     });
   });
 }
+/* split a job across its team: round-robin items, each member gets its share of the budget */
+function team(role,items){var n=TEAM[role]||1,out=[];for(var k=0;k<n;k++)out.push([]);items.forEach(function(el,i){out[i%n].push(el)});
+  return out.map(function(list,k){return{role:k?role+(k+1):role,items:list};}).filter(function(m){return m.items.length});}
+function teamJob(role,items,budget,delay,kind){var t=team(role,items);
+  return Promise.all(t.map(function(m,k){return job(m.role,m.items,budget*m.items.length/items.length,delay+k*60,kind);}));}
+function teamType(role,items,budget,delay){var t=team(role,items);
+  return Promise.all(t.map(function(m,k){return typeJob(m.role,m.items,budget*m.items.length/items.length,delay+k*60);}));}
 /* typing budget is shared by length so long paragraphs take longer */
 function typeJob(role,items,budget,delay){
   if(!items.length)return Promise.resolve();
@@ -835,13 +845,13 @@ function typeJob(role,items,budget,delay){
 function review(batch){
   var c=crew.review,b=batch[0];
   return new Promise(function(res){
-    add({dur:650,start:function(){wake(c);},step:function(p){c.get=function(){var r=b.getBoundingClientRect();return[r.left+r.width*(.08+.84*p),r.top+Math.min(r.height*.5,40)];};},
+    add({dur:420,start:function(){wake(c);},step:function(p){c.get=function(){var r=b.getBoundingClientRect();return[r.left+r.width*(.08+.84*p),r.top+Math.min(r.height*.5,40)];};},
       done:function(){rest(c);res();}});});
 }
 function ship(batch){
   var c=crew.ship,b=batch[0];
   return new Promise(function(res){
-    add({dur:420,start:function(){wake(c);c.get=function(){var r=b.getBoundingClientRect();return[r.right-60,r.top+22];};},
+    add({dur:300,start:function(){wake(c);c.get=function(){var r=b.getBoundingClientRect();return[r.right-60,r.top+22];};},
       done:function(){clickFx(c);rest(c);
         if(getComputedStyle(b).position==='static')b.style.position='relative';
         var chip=document.createElement('span');chip.className='ship-chip';chip.setAttribute('aria-hidden','true');
@@ -878,15 +888,15 @@ function build(batch,sp){
   var imgs=batch.reduce(function(a,b){return a.concat([].slice.call(b.querySelectorAll('[data-develop]')))},[]);
   var tick_=setInterval(function(){say(name)},250);say(name);
   var jobs=[
-    job('frame',outl.filter(function(e){return !isBtn(e)}),1500/sp,0,'outline'),
-    job('button',outl.filter(isBtn),1100/sp,250/sp,'outline'),
-    typeJob('heading',typ.filter(isHead),1500/sp,300/sp),
-    typeJob('copy',typ.filter(function(e){return !isHead(e)&&isCopy(e)}),2100/sp,500/sp),
-    typeJob('label',typ.filter(function(e){return !isHead(e)&&!isCopy(e)}),1400/sp,650/sp),
-    job('fill',pnt.filter(function(e){return !isBtn(e)}),1200/sp,700/sp,'paint'),
-    job('btnfill',pnt.filter(isBtn),900/sp,1300/sp,'paint'),
-    job('media',imgs,1300/sp,900/sp,'develop'),
-    job('layout',shw,1300/sp,1200/sp,'show')
+    teamJob('frame',outl.filter(function(e){return !isBtn(e)}),1500/sp,0,'outline'),
+    teamJob('button',outl.filter(isBtn),1100/sp,200/sp,'outline'),
+    teamType('heading',typ.filter(isHead),1500/sp,200/sp),
+    teamType('copy',typ.filter(function(e){return !isHead(e)&&isCopy(e)}),2100/sp,300/sp),
+    teamType('label',typ.filter(function(e){return !isHead(e)&&!isCopy(e)}),1400/sp,400/sp),
+    teamJob('fill',pnt.filter(function(e){return !isBtn(e)}),1200/sp,450/sp,'paint'),
+    teamJob('btnfill',pnt.filter(isBtn),900/sp,800/sp,'paint'),
+    teamJob('media',imgs,1300/sp,550/sp,'develop'),
+    teamJob('layout',shw,1300/sp,700/sp,'show')
   ];
   return Promise.all(jobs).then(function(){return review(batch);}).then(function(){return ship(batch);})
     .then(function(){clearInterval(tick_);batch.forEach(finish);return wait(160/sp);});
